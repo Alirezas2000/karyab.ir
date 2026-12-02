@@ -7,7 +7,7 @@
   "dev": "vite",
   "generate:otp": "node scripts/generate-otp-codes.mjs",
   "build": "vite build && node scripts/prepare-dist.mjs",
-  "build:pages": "vite build --base=/karyab/ && node scripts/prepare-dist.mjs",
+  "build:pages": "vite build --base=/karyab.ir/ && node scripts/prepare-dist.mjs",
   "build:domain": "vite build --base=/ && node scripts/prepare-dist.mjs --cname=karyab.ir",
   "preview": "vite preview",
   "lint": "eslint .",
