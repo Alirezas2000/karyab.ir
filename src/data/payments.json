@@ -1,0 +1,14 @@
+[
+  { "id": "seed-1", "planId": "bronze", "amount": 99000, "requests": 10, "createdAt": "2026-06-12T10:00:00.000Z", "transactionNumber": "KRY-SEED-001" },
+  { "id": "seed-2", "planId": "gold", "amount": 299000, "requests": 50, "createdAt": "2026-06-28T10:00:00.000Z", "transactionNumber": "KRY-SEED-002" },
+  { "id": "seed-3", "planId": "bronze", "amount": 99000, "requests": 10, "createdAt": "2026-07-09T10:00:00.000Z", "transactionNumber": "KRY-SEED-003" },
+  { "id": "seed-4", "planId": "diamond", "amount": 499000, "requests": 100, "createdAt": "2026-07-21T10:00:00.000Z", "transactionNumber": "KRY-SEED-004" },
+  { "id": "seed-5", "planId": "gold", "amount": 299000, "requests": 50, "createdAt": "2026-08-05T10:00:00.000Z", "transactionNumber": "KRY-SEED-005" },
+  { "id": "seed-6", "planId": "bronze", "amount": 99000, "requests": 10, "createdAt": "2026-08-19T10:00:00.000Z", "transactionNumber": "KRY-SEED-006" },
+  { "id": "seed-7", "planId": "diamond", "amount": 499000, "requests": 100, "createdAt": "2026-09-03T10:00:00.000Z", "transactionNumber": "KRY-SEED-007" },
+  { "id": "seed-8", "planId": "gold", "amount": 299000, "requests": 50, "createdAt": "2026-09-24T10:00:00.000Z", "transactionNumber": "KRY-SEED-008" },
+  { "id": "seed-9", "planId": "gold", "amount": 299000, "requests": 50, "createdAt": "2026-10-11T10:00:00.000Z", "transactionNumber": "KRY-SEED-009" },
+  { "id": "seed-10", "planId": "bronze", "amount": 99000, "requests": 10, "createdAt": "2026-10-27T10:00:00.000Z", "transactionNumber": "KRY-SEED-010" },
+  { "id": "seed-11", "planId": "diamond", "amount": 499000, "requests": 100, "createdAt": "2026-11-04T10:00:00.000Z", "transactionNumber": "KRY-SEED-011" },
+  { "id": "seed-12", "planId": "bronze", "amount": 99000, "requests": 10, "createdAt": "2026-11-15T10:00:00.000Z", "transactionNumber": "KRY-SEED-012" }
+]

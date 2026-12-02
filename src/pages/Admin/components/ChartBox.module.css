@@ -1,0 +1,11 @@
+.box {
+  width: 100%;
+  height: 290px;
+}
+
+.empty {
+  margin: 0;
+  padding: 40px 0;
+  color: var(--a-muted);
+  text-align: center;
+}

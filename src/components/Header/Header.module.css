@@ -1,0 +1,119 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  height: var(--header-height);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.navWrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  margin-inline-start: var(--space-5);
+}
+
+.auth {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-inline-start: auto;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.btnGhost,
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2) var(--space-5);
+  border-radius: var(--radius-pill);
+  font-weight: 500;
+  transition: transform var(--transition-fast), box-shadow var(--transition);
+}
+
+.btnGhost {
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+.btnGhost:hover {
+  background: var(--color-bg);
+  color: var(--color-primary);
+}
+
+.btnPrimary {
+  background: var(--gradient-primary);
+  color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.btnPrimary:hover {
+  color: var(--color-white);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.burger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-white);
+  color: var(--color-primary);
+}
+
+@media (max-width: 860px) {
+  .actions {
+    margin-inline-start: auto;
+  }
+
+  .burger {
+    display: inline-flex;
+  }
+
+  .navWrap {
+    display: none;
+    position: absolute;
+    top: var(--header-height);
+    inset-inline: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-4);
+    margin: 0;
+    padding: var(--space-4);
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+    box-shadow: var(--shadow-md);
+  }
+
+  .navWrap.open {
+    display: flex;
+  }
+
+  .auth {
+    margin: 0;
+  }
+
+  .auth > a {
+    flex: 1;
+  }
+}

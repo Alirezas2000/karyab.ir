@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1, "jobId": 3, "employerId": "emp-2", "freelancerId": "fl-1",
+    "price": 7500000, "durationDays": 10, "status": "pending", "createdAt": "2026-11-15",
+    "message": {
+      "fa": "چند سال است روی هویت بصری برندهای کوچک کار می‌کنم. لوگوی دو زبانه را با دو دور اصلاحات تحویل می‌دهم.",
+      "en": "I have worked on visual identity for small brands for years. I will deliver the bilingual logo with two revision rounds."
+    }
+  },
+  {
+    "id": 2, "jobId": 4, "employerId": "emp-3", "freelancerId": "fl-1",
+    "price": 4000000, "durationDays": 7, "status": "pending", "createdAt": "2026-11-14",
+    "message": {
+      "fa": "قالب‌ها را در فیگما طراحی می‌کنم و فایل منبع قابل ویرایش هم تحویل می‌دهم.",
+      "en": "I will design the templates in Figma and deliver editable source files too."
+    }
+  },
+  {
+    "id": 3, "jobId": 1, "employerId": "emp-1", "freelancerId": "fl-2",
+    "price": 26000000, "durationDays": 28, "status": "pending", "createdAt": "2026-11-16",
+    "message": {
+      "fa": "تجربه ساخت چند سایت شرکتی با React دارم و تحویل مرحله‌ای هفتگی را می‌پذیرم.",
+      "en": "I have built several corporate sites with React and accept weekly milestone delivery."
+    }
+  },
+  {
+    "id": 4, "jobId": 14, "employerId": "emp-1", "freelancerId": "fl-3",
+    "price": 6500000, "durationDays": 14, "status": "pending", "createdAt": "2026-11-13",
+    "message": {
+      "fa": "ترجمه مستندات نرم‌افزاری را با حفظ اصطلاحات تخصصی و ویرایش نهایی انجام می‌دهم.",
+      "en": "I will translate the software documentation, keeping technical terms intact, with a final edit."
+    }
+  },
+  {
+    "id": 5, "jobId": 5, "employerId": "emp-1", "freelancerId": "fl-4",
+    "price": 14000000, "durationDays": 30, "status": "pending", "createdAt": "2026-11-12",
+    "message": {
+      "fa": "گزارش عملکرد هفتگی و بهینه‌سازی کمپین‌های گوگل ادز را به‌صورت منظم ارائه می‌دهم.",
+      "en": "I will provide weekly performance reports and regular Google Ads campaign optimization."
+    }
+  },
+  {
+    "id": 6, "jobId": 13, "employerId": "emp-1", "freelancerId": "fl-5",
+    "price": 5500000, "durationDays": 25, "status": "pending", "createdAt": "2026-11-11",
+    "message": {
+      "fa": "هشت مقاله اورجینال و بهینه برای سئو می‌نویسم و منابع پژوهش را هم ارائه می‌دهم.",
+      "en": "I will write eight original, SEO-friendly articles and share the research sources."
+    }
+  },
+  {
+    "id": 7, "jobId": 7, "employerId": "emp-5", "freelancerId": "fl-6",
+    "price": 9500000, "durationDays": 30, "status": "rejected", "createdAt": "2026-11-09",
+    "message": {
+      "fa": "ثبت اسناد و تهیه تراز ماهانه را با اکسل انجام می‌دهم.",
+      "en": "I will handle document entry and monthly trial balance in Excel."
+    }
+  },
+  {
+    "id": 8, "jobId": 12, "employerId": "emp-4", "freelancerId": "fl-7",
+    "price": 13000000, "durationDays": 60, "status": "pending", "createdAt": "2026-11-10",
+    "message": {
+      "fa": "کلاس‌های گروهی کوچک را سه جلسه در هفته برگزار می‌کنم و گزارش ماهانه می‌دهم.",
+      "en": "I will run small group classes three times a week and send a monthly report."
+    }
+  },
+  {
+    "id": 9, "jobId": 10, "employerId": "emp-5", "freelancerId": "fl-9",
+    "price": 17000000, "durationDays": 20, "status": "pending", "createdAt": "2026-11-08",
+    "message": {
+      "fa": "مدل سه‌بعدی و رندرهای نهایی با کیفیت بالا را در ۲۰ روز تحویل می‌دهم.",
+      "en": "I will deliver the 3D model and high-quality final renders within 20 days."
+    }
+  },
+  {
+    "id": 10, "jobId": 19, "employerId": "emp-1", "freelancerId": "fl-8",
+    "price": 8500000, "durationDays": 30, "status": "pending", "createdAt": "2026-11-07",
+    "message": {
+      "fa": "پشتیبانی چت را در شیفت عصر انجام می‌دهم و درخواست‌های فنی را ثبت می‌کنم.",
+      "en": "I will handle chat support on the evening shift and log technical requests."
+    }
+  }
+]

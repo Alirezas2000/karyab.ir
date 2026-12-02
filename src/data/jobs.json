@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1, "categoryId": "it", "employerId": "emp-1",
+    "employerName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "title": { "fa": "توسعه‌دهنده React برای وب‌سایت شرکتی", "en": "React Developer for a Corporate Website" },
+    "description": { "fa": "طراحی و پیاده‌سازی وب‌سایت شرکتی واکنش‌گرا با React و اتصال به یک API آماده.", "en": "Build a responsive corporate website with React and integrate an existing API." },
+    "price": 28000000, "durationDays": 30, "publishedAt": "2026-11-14", "status": "open",
+    "skills": { "fa": ["React", "JavaScript", "CSS"], "en": ["React", "JavaScript", "CSS"] },
+    "terms": { "fa": "تحویل مرحله‌ای به‌صورت هفتگی و ارائه کد از طریق گیت‌هاب.", "en": "Weekly milestone delivery; code delivered via GitHub." }
+  },
+  {
+    "id": 2, "categoryId": "it", "employerId": "emp-3",
+    "employerName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "title": { "fa": "توسعه اپلیکیشن موبایل سفارش غذا", "en": "Food Ordering Mobile App Development" },
+    "description": { "fa": "ساخت اپلیکیشن موبایل برای ثبت سفارش، مشاهده منو و پیگیری وضعیت ارسال.", "en": "Create a mobile app for placing orders, browsing the menu and tracking delivery status." },
+    "price": 45000000, "durationDays": 60, "publishedAt": "2026-11-12", "status": "open",
+    "skills": { "fa": ["Flutter", "Dart", "Firebase"], "en": ["Flutter", "Dart", "Firebase"] },
+    "terms": { "fa": "ارائه نسخه آزمایشی در انتهای ماه اول.", "en": "A test build is expected at the end of the first month." }
+  },
+  {
+    "id": 3, "categoryId": "graphic", "employerId": "emp-2",
+    "employerName": { "fa": "استودیو رنگین", "en": "Rangin Studio" },
+    "title": { "fa": "طراحی لوگو و هویت بصری برند", "en": "Logo & Brand Identity Design" },
+    "description": { "fa": "طراحی لوگوی دو زبانه فارسی و انگلیسی به همراه راهنمای رنگ و فونت.", "en": "Design a bilingual Persian/English logo with a color and typography guide." },
+    "price": 8000000, "durationDays": 10, "publishedAt": "2026-11-13", "status": "open",
+    "skills": { "fa": ["ایلاستریتور", "تایپوگرافی", "برندینگ"], "en": ["Illustrator", "Typography", "Branding"] },
+    "terms": { "fa": "تحویل فایل‌های برداری و دو دور اصلاحات رایگان.", "en": "Vector files delivered with two free revision rounds." }
+  },
+  {
+    "id": 4, "categoryId": "graphic", "employerId": "emp-3",
+    "employerName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "title": { "fa": "طراحی قالب پست و استوری اینستاگرام", "en": "Instagram Post & Story Templates" },
+    "description": { "fa": "طراحی ۱۰ قالب قابل ویرایش برای پست و استوری فروشگاه.", "en": "Design 10 editable templates for the store's posts and stories." },
+    "price": 4500000, "durationDays": 7, "publishedAt": "2026-11-10", "status": "open",
+    "skills": { "fa": ["فیگما", "فتوشاپ", "خلاقیت"], "en": ["Figma", "Photoshop", "Creativity"] },
+    "terms": { "fa": "تحویل فایل‌های منبع به همراه خروجی تصویری.", "en": "Source files delivered along with exported images." }
+  },
+  {
+    "id": 5, "categoryId": "marketing", "employerId": "emp-1",
+    "employerName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "title": { "fa": "کارشناس سئو و تبلیغات گوگل", "en": "SEO & Google Ads Specialist" },
+    "description": { "fa": "بهینه‌سازی سایت و مدیریت کمپین‌های تبلیغاتی گوگل برای افزایش بازدید.", "en": "Optimize the website and manage Google Ads campaigns to grow traffic." },
+    "price": 15000000, "durationDays": 30, "publishedAt": "2026-11-09", "status": "open",
+    "skills": { "fa": ["سئو", "گوگل ادز", "تحلیل داده"], "en": ["SEO", "Google Ads", "Data Analysis"] },
+    "terms": { "fa": "ارائه گزارش عملکرد هفتگی.", "en": "A weekly performance report is required." }
+  },
+  {
+    "id": 6, "categoryId": "sales", "employerId": "emp-3",
+    "employerName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "title": { "fa": "کارشناس فروش تلفنی", "en": "Telesales Representative" },
+    "description": { "fa": "تماس با مشتریان بالقوه، معرفی محصولات و ثبت سفارش.", "en": "Call potential customers, present products and register orders." },
+    "price": 12000000, "durationDays": 30, "publishedAt": "2026-11-08", "status": "open",
+    "skills": { "fa": ["مذاکره", "سی‌آر‌ام", "ارتباط مؤثر"], "en": ["Negotiation", "CRM", "Communication"] },
+    "terms": { "fa": "ساعت کاری ۹ تا ۱۵ و امکان دورکاری.", "en": "Working hours 9 to 15; remote work possible." }
+  },
+  {
+    "id": 7, "categoryId": "accounting", "employerId": "emp-5",
+    "employerName": { "fa": "گروه ساختمانی آرمان", "en": "Arman Construction Group" },
+    "title": { "fa": "حسابدار مالی پاره‌وقت", "en": "Part-Time Financial Accountant" },
+    "description": { "fa": "ثبت اسناد، تهیه تراز ماهانه و آماده‌سازی گزارش‌های مالی.", "en": "Record documents, prepare monthly trial balance and financial reports." },
+    "price": 10000000, "durationDays": 30, "publishedAt": "2026-11-07", "status": "open",
+    "skills": { "fa": ["حسابداری مالی", "اکسل", "تهیه تراز"], "en": ["Financial Accounting", "Excel", "Trial Balance"] },
+    "terms": { "fa": "حضور هفته‌ای سه روز در دفتر.", "en": "Three days a week at the office." }
+  },
+  {
+    "id": 8, "categoryId": "hr", "employerId": "emp-1",
+    "employerName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "title": { "fa": "جذب و مصاحبه نیروی فروش", "en": "Sales Staff Recruitment & Interviews" },
+    "description": { "fa": "انتشار آگهی، غربالگری رزومه و مصاحبه اولیه برای پنج موقعیت فروش.", "en": "Publish ads, screen resumes and run first interviews for five sales positions." },
+    "price": 9000000, "durationDays": 20, "publishedAt": "2026-11-06", "status": "open",
+    "skills": { "fa": ["جذب استعداد", "مصاحبه", "ارزیابی رزومه"], "en": ["Talent Acquisition", "Interviewing", "Resume Screening"] },
+    "terms": { "fa": "ارائه فهرست نهایی کاندیداها در پایان دوره.", "en": "A final shortlist is delivered at the end." }
+  },
+  {
+    "id": 9, "categoryId": "admin", "employerId": "emp-4",
+    "employerName": { "fa": "آموزشگاه دانش‌پژوه", "en": "Danesh Academy" },
+    "title": { "fa": "ورود اطلاعات و تایپ اسناد", "en": "Data Entry & Document Typing" },
+    "description": { "fa": "تایپ و ورود اطلاعات فرم‌های ثبت‌نام دانش‌آموزان در اکسل.", "en": "Type and enter student registration form data into Excel." },
+    "price": 3500000, "durationDays": 10, "publishedAt": "2026-11-05", "status": "open",
+    "skills": { "fa": ["اکسل", "تایپ سریع", "دقت"], "en": ["Excel", "Fast Typing", "Accuracy"] },
+    "terms": { "fa": "کنترل دقت داده‌ها قبل از تحویل نهایی.", "en": "Data accuracy is checked before final delivery." }
+  },
+  {
+    "id": 10, "categoryId": "engineering", "employerId": "emp-5",
+    "employerName": { "fa": "گروه ساختمانی آرمان", "en": "Arman Construction Group" },
+    "title": { "fa": "مدل‌سازی سه‌بعدی واحد مسکونی", "en": "3D Modeling of a Residential Unit" },
+    "description": { "fa": "مدل‌سازی سه‌بعدی و تهیه رندر از یک واحد مسکونی ۱۲۰ متری.", "en": "Create a 3D model and renders of a 120 sqm residential unit." },
+    "price": 18000000, "durationDays": 21, "publishedAt": "2026-11-04", "status": "open",
+    "skills": { "fa": ["اتوکد", "اسکچاپ", "رویت"], "en": ["AutoCAD", "SketchUp", "Revit"] },
+    "terms": { "fa": "تحویل مدل و رندرهای نهایی با کیفیت بالا.", "en": "Model and final high-quality renders are delivered." }
+  },
+  {
+    "id": 11, "categoryId": "medical", "employerId": "emp-6",
+    "employerName": { "fa": "کلینیک رادمهر", "en": "Radmehr Clinic" },
+    "title": { "fa": "منشی و نوبت‌دهی مطب", "en": "Clinic Secretary & Appointment Scheduling" },
+    "description": { "fa": "مدیریت نوبت‌ها، پاسخ‌گویی به تماس‌ها و پذیرش بیماران.", "en": "Manage appointments, answer calls and receive patients." },
+    "price": 8500000, "durationDays": 30, "publishedAt": "2026-11-03", "status": "open",
+    "skills": { "fa": ["نوبت‌دهی", "ارتباط با بیمار", "نرم‌افزار آفیس"], "en": ["Scheduling", "Patient Communication", "Office Software"] },
+    "terms": { "fa": "شیفت صبح، شنبه تا چهارشنبه.", "en": "Morning shift, Saturday to Wednesday." }
+  },
+  {
+    "id": 12, "categoryId": "education", "employerId": "emp-4",
+    "employerName": { "fa": "آموزشگاه دانش‌پژوه", "en": "Danesh Academy" },
+    "title": { "fa": "مدرس آنلاین ریاضی دبیرستان", "en": "Online High-School Math Tutor" },
+    "description": { "fa": "تدریس آنلاین ریاضی پایه یازدهم در کلاس‌های گروهی کوچک.", "en": "Teach 11th-grade math online in small group classes." },
+    "price": 14000000, "durationDays": 60, "publishedAt": "2026-11-02", "status": "open",
+    "skills": { "fa": ["ریاضی", "تدریس آنلاین", "برنامه‌ریزی درسی"], "en": ["Mathematics", "Online Teaching", "Lesson Planning"] },
+    "terms": { "fa": "سه جلسه در هفته و ارائه گزارش پیشرفت ماهانه.", "en": "Three sessions per week and a monthly progress report." }
+  },
+  {
+    "id": 13, "categoryId": "content", "employerId": "emp-1",
+    "employerName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "title": { "fa": "نویسنده مقالات وبلاگ فناوری", "en": "Tech Blog Article Writer" },
+    "description": { "fa": "نگارش ۸ مقاله تخصصی درباره فناوری به زبان ساده و بهینه برای سئو.", "en": "Write 8 in-depth, SEO-friendly technology articles in plain language." },
+    "price": 6000000, "durationDays": 30, "publishedAt": "2026-11-01", "status": "open",
+    "skills": { "fa": ["نویسندگی", "سئوی محتوا", "پژوهش"], "en": ["Writing", "SEO Writing", "Research"] },
+    "terms": { "fa": "متن اورجینال و بدون کپی‌برداری.", "en": "Original text only, no plagiarism." }
+  },
+  {
+    "id": 14, "categoryId": "translation", "employerId": "emp-1",
+    "employerName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "title": { "fa": "ترجمه مستندات فنی انگلیسی به فارسی", "en": "Technical Documentation Translation EN to FA" },
+    "description": { "fa": "ترجمه حدود ۵۰ صفحه مستندات نرم‌افزاری با حفظ اصطلاحات تخصصی.", "en": "Translate about 50 pages of software documentation, keeping technical terms intact." },
+    "price": 7000000, "durationDays": 14, "publishedAt": "2026-10-30", "status": "open",
+    "skills": { "fa": ["ترجمه تخصصی", "ویراستاری", "واژه‌نامه فنی"], "en": ["Technical Translation", "Editing", "Terminology"] },
+    "terms": { "fa": "تحویل فایل ورد و ویرایش‌شده.", "en": "Edited Word file delivered." }
+  },
+  {
+    "id": 15, "categoryId": "legal", "employerId": "emp-5",
+    "employerName": { "fa": "گروه ساختمانی آرمان", "en": "Arman Construction Group" },
+    "title": { "fa": "تنظیم قراردادهای همکاری با پیمانکاران", "en": "Drafting Contractor Cooperation Agreements" },
+    "description": { "fa": "تهیه سه نمونه قرارداد استاندارد برای همکاری با پیمانکاران جزء.", "en": "Prepare three standard agreements for subcontractor cooperation." },
+    "price": 9500000, "durationDays": 15, "publishedAt": "2026-10-29", "status": "open",
+    "skills": { "fa": ["حقوق قراردادها", "نگارش حقوقی", "مشاوره"], "en": ["Contract Law", "Legal Drafting", "Consulting"] },
+    "terms": { "fa": "یک جلسه توضیح نهایی پس از تحویل.", "en": "One final walkthrough session after delivery." }
+  },
+  {
+    "id": 16, "categoryId": "construction", "employerId": "emp-5",
+    "employerName": { "fa": "گروه ساختمانی آرمان", "en": "Arman Construction Group" },
+    "title": { "fa": "ناظر بازسازی واحد اداری", "en": "Office Renovation Supervisor" },
+    "description": { "fa": "نظارت بر روند بازسازی یک واحد اداری ۲۰۰ متری و کنترل کیفیت اجرا.", "en": "Supervise the renovation of a 200 sqm office and control execution quality." },
+    "price": 22000000, "durationDays": 45, "publishedAt": "2026-10-28", "status": "open",
+    "skills": { "fa": ["نظارت کارگاهی", "متره و برآورد", "مدیریت پیمانکار"], "en": ["Site Supervision", "Quantity Surveying", "Contractor Management"] },
+    "terms": { "fa": "بازدید حضوری حداقل سه بار در هفته.", "en": "On-site visits at least three times a week." }
+  },
+  {
+    "id": 17, "categoryId": "logistics", "employerId": "emp-3",
+    "employerName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "title": { "fa": "برنامه‌ریزی توزیع و ارسال سفارش‌ها", "en": "Order Distribution & Shipping Planning" },
+    "description": { "fa": "بهینه‌سازی مسیر ارسال و زمان‌بندی تحویل سفارش‌ها در سطح شهر.", "en": "Optimize delivery routes and scheduling for city-wide orders." },
+    "price": 11000000, "durationDays": 30, "publishedAt": "2026-10-27", "status": "open",
+    "skills": { "fa": ["لجستیک", "اکسل", "مدیریت انبار"], "en": ["Logistics", "Excel", "Warehouse Management"] },
+    "terms": { "fa": "ارائه گزارش هفتگی از زمان تحویل.", "en": "A weekly delivery-time report is required." }
+  },
+  {
+    "id": 18, "categoryId": "food", "employerId": "emp-3",
+    "employerName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "title": { "fa": "طراحی منو و استانداردسازی دستور پخت", "en": "Menu Design & Recipe Standardization" },
+    "description": { "fa": "تدوین منوی جدید و دستور پخت استاندارد برای یک آشپزخانه مرکزی.", "en": "Create a new menu and standard recipes for a central kitchen." },
+    "price": 6500000, "durationDays": 14, "publishedAt": "2026-10-25", "status": "open",
+    "skills": { "fa": ["آشپزی", "هزینه‌یابی", "منو‌نویسی"], "en": ["Cooking", "Food Costing", "Menu Writing"] },
+    "terms": { "fa": "ارائه جدول هزینه هر پرس.", "en": "A per-portion cost table is delivered." }
+  },
+  {
+    "id": 19, "categoryId": "support", "employerId": "emp-1",
+    "employerName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "title": { "fa": "اپراتور پشتیبانی چت آنلاین", "en": "Online Chat Support Operator" },
+    "description": { "fa": "پاسخ‌گویی به پرسش مشتریان در چت سایت و ثبت درخواست‌های فنی.", "en": "Answer customer questions in website chat and log technical requests." },
+    "price": 9000000, "durationDays": 30, "publishedAt": "2026-10-24", "status": "open",
+    "skills": { "fa": ["پاسخ‌گویی", "تایپ سریع", "صبوری"], "en": ["Customer Care", "Fast Typing", "Patience"] },
+    "terms": { "fa": "شیفت عصر، امکان دورکاری.", "en": "Evening shift, remote work possible." }
+  },
+  {
+    "id": 20, "categoryId": "home-business", "employerId": "emp-3",
+    "employerName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "title": { "fa": "بسته‌بندی و فروش صنایع‌دستی خانگی", "en": "Packaging & Selling Home-Made Crafts" },
+    "description": { "fa": "بسته‌بندی محصولات صنایع‌دستی و عکاسی ساده از آن‌ها برای فروشگاه.", "en": "Package handmade products and take simple photos for the store." },
+    "price": 5000000, "durationDays": 20, "publishedAt": "2026-10-22", "status": "open",
+    "skills": { "fa": ["بسته‌بندی", "عکاسی محصول", "خلاقیت"], "en": ["Packaging", "Product Photography", "Creativity"] },
+    "terms": { "fa": "امکان انجام کار در منزل.", "en": "Work can be done at home." }
+  }
+]

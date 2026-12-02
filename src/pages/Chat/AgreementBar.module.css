@@ -1,0 +1,101 @@
+.wrap {
+  border-bottom: 1px solid var(--color-border);
+  background: #faf7ff;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  padding: var(--space-2) var(--space-4);
+}
+
+.summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  font-size: 0.9rem;
+}
+
+.pill {
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.none {
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+}
+
+.proposed {
+  background: #fff4e0;
+  color: #8a5200;
+}
+
+.agreed {
+  background: #effaf5;
+  color: var(--color-success);
+}
+
+.by {
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.actions .btn {
+  padding: 6px var(--space-3);
+  font-size: 0.82rem;
+}
+
+.decline {
+  border-color: var(--color-danger);
+  background: transparent;
+  color: var(--color-danger);
+}
+
+.decline:hover {
+  background: #fdecea;
+  color: var(--color-danger);
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4) var(--space-4);
+  border-top: 1px dashed var(--color-border);
+}
+
+.form > div:first-child {
+  flex: 1;
+  min-width: 220px;
+}
+
+.formActions {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: 28px;
+}
+
+.formActions .btn {
+  padding: 9px var(--space-4);
+  font-size: 0.88rem;
+}
+
+@media (max-width: 560px) {
+  .formActions {
+    margin-top: 0;
+  }
+}

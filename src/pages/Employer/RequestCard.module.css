@@ -1,0 +1,151 @@
+.card {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-white);
+  box-shadow: var(--shadow-sm);
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.avatar {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--gradient-primary);
+  color: var(--color-white);
+  font-weight: 700;
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.person > div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.5;
+}
+
+.specialty {
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.status {
+  padding: 3px var(--space-4);
+  border-radius: var(--radius-pill);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.pending {
+  background: #fff4e0;
+  color: #8a5200;
+}
+
+.accepted {
+  background: #effaf5;
+  color: var(--color-success);
+}
+
+.rejected {
+  background: #fdecea;
+  color: var(--color-danger);
+}
+
+.project {
+  margin-bottom: var(--space-2);
+  font-size: 0.93rem;
+}
+
+.project span {
+  color: var(--color-text-muted);
+}
+
+.message {
+  margin-bottom: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  font-size: 0.93rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  margin: 0 0 var(--space-4);
+}
+
+.meta div {
+  display: flex;
+  flex-direction: column;
+}
+
+.meta dt {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.meta dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.hint {
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-md);
+  background: #fff4e0;
+  color: #8a5200;
+  font-size: 0.85rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.actions .btn {
+  padding-block: 9px;
+  font-size: 0.9rem;
+}
+
+.reject {
+  border-color: var(--color-danger);
+  background: transparent;
+  color: var(--color-danger);
+}
+
+.reject:hover {
+  background: #fdecea;
+  color: var(--color-danger);
+}
+
+.chatNote {
+  margin: 0;
+  color: var(--color-success);
+  font-size: 0.88rem;
+  font-weight: 500;
+}

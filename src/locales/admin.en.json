@@ -1,0 +1,376 @@
+{
+  "brand": "Karyab | Admin",
+  "panelTitle": "Admin panel",
+  "backToSite": "Back to site",
+  "openMenu": "Open menu",
+  "closeMenu": "Close menu",
+  "nav": {
+    "dashboard": "Dashboard",
+    "employers": "Manage employers",
+    "freelancers": "Manage freelancers",
+    "projects": "Manage projects",
+    "requests": "Proposals",
+    "messages": "Manage messages",
+    "reviews": "Manage reviews",
+    "stats": "Site statistics",
+    "settings": "Settings",
+    "logout": "Log out"
+  },
+  "common": {
+    "searchLabel": "Search",
+    "all": "All",
+    "results": "{count} items",
+    "empty": "Nothing found.",
+    "clearFilters": "Clear filters",
+    "actions": "Actions",
+    "view": "View",
+    "delete": "Delete",
+    "close": "Close",
+    "cancel": "Cancel",
+    "showMore": "Show more",
+    "deletedUser": "Deleted user",
+    "deletedProject": "Deleted listing",
+    "storageError": "Saving failed. Your browser storage may be full."
+  },
+  "login": {
+    "title": "Admin panel login",
+    "subtitle": "Enter the admin username and password to continue.",
+    "username": "Username",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "submit": "Log in",
+    "invalid": "The username or password is incorrect.",
+    "demoTitle": "Demo admin account",
+    "demoText": "Username: {username} | Password: {password}",
+    "fill": "Fill automatically",
+    "warning": "Demo version: this panel has no real security. The login details are inside the site's code and anyone can read them. Do not use your real password.",
+    "loggedOut": "You have been logged out of the admin panel.",
+    "welcome": "Welcome, {name}."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {name}",
+    "subtitle": "A summary of Karyab. All data is fictional and read from your browser.",
+    "cards": {
+      "users": "Total users",
+      "employers": "Employers",
+      "freelancers": "Freelancers",
+      "projects": "Projects",
+      "requests": "Proposals",
+      "completed": "Completed projects",
+      "revenue": "Hypothetical revenue"
+    },
+    "revenueHint": "Total plan purchases (demo)",
+    "charts": {
+      "revenueTitle": "Hypothetical monthly revenue",
+      "revenueSub": "Total plan purchases in Toman",
+      "revenueLabel": "Revenue",
+      "projectsStatusTitle": "Project status",
+      "requestsStatusTitle": "Proposal status",
+      "categoriesTitle": "Projects by category",
+      "categoriesSub": "The six largest categories",
+      "projectLabel": "Projects",
+      "total": "Total",
+      "empty": "No data to display."
+    },
+    "status": {
+      "open": "Accepting proposals",
+      "inProgress": "In progress",
+      "completed": "Completed",
+      "pending": "Pending review",
+      "accepted": "Accepted",
+      "rejected": "Rejected"
+    }
+  },
+  "moderation": {
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "rejectedNote": "This project was rejected by an admin and is not shown on the site."
+  },
+  "users": {
+    "subtitle": {
+      "employer": "View registered employers, search, block (demo) or delete them.",
+      "freelancer": "View registered freelancers, search, block (demo) or delete them."
+    },
+    "searchPlaceholder": "Search name, mobile number, company or specialty...",
+    "filterStatus": "Account status",
+    "columns": {
+      "name": "Name",
+      "phone": "Mobile number",
+      "joined": "Joined",
+      "projects": "Projects",
+      "proposals": "Proposals",
+      "status": "Status"
+    },
+    "status": {
+      "active": "Active",
+      "blocked": "Blocked"
+    },
+    "actions": {
+      "block": "Block (demo)",
+      "unblock": "Unblock"
+    },
+    "details": {
+      "title": "User details",
+      "name": "Name",
+      "phone": "Mobile number",
+      "role": "Role",
+      "joined": "Joined",
+      "status": "Account status",
+      "company": "Company",
+      "projects": "Projects",
+      "proposals": "Proposals",
+      "specialty": "Specialty",
+      "category": "Job category",
+      "skills": "Skills",
+      "about": "About",
+      "plan": "Plan",
+      "freePlan": "Free",
+      "experience": "Work experience"
+    },
+    "confirm": {
+      "blockTitle": "Block user",
+      "blockText": "Block '{name}'? Blocking is a demo feature; a blocked user cannot log in to the site.",
+      "block": "Block",
+      "unblockTitle": "Unblock user",
+      "unblockText": "Remove the block on '{name}'?",
+      "unblock": "Unblock",
+      "deleteTitle": "Delete user",
+      "deleteText": "Delete '{name}' together with all related projects, proposals and chats? This cannot be undone.",
+      "delete": "Delete"
+    },
+    "toast": {
+      "blocked": "The user was blocked.",
+      "unblocked": "The user was unblocked.",
+      "deleted": "The user was deleted."
+    }
+  },
+  "projects": {
+    "subtitle": "View all listings, search and filter, approve or reject, and delete if needed.",
+    "searchPlaceholder": "Search title, employer or category...",
+    "filterStatus": "Project status",
+    "filterModeration": "Admin review",
+    "filterCategory": "Category",
+    "columns": {
+      "title": "Title",
+      "employer": "Employer",
+      "category": "Category",
+      "budget": "Budget",
+      "status": "Status",
+      "moderation": "Admin review",
+      "published": "Published"
+    },
+    "actions": {
+      "approve": "Approve project",
+      "reject": "Reject project"
+    },
+    "details": {
+      "title": "Project details",
+      "projectTitle": "Title",
+      "employer": "Employer",
+      "category": "Category",
+      "budget": "Budget",
+      "duration": "Duration",
+      "status": "Status",
+      "moderation": "Admin review",
+      "published": "Published",
+      "proposals": "Proposals",
+      "skills": "Skills",
+      "description": "Description",
+      "terms": "Terms",
+      "viewOnSite": "View on site"
+    },
+    "confirm": {
+      "rejectTitle": "Reject project",
+      "rejectText": "Reject '{title}'? A rejected project is hidden from the site and the employer is told in their panel.",
+      "reject": "Reject",
+      "deleteTitle": "Delete project",
+      "deleteText": "Delete '{title}' together with all related proposals and chats? This cannot be undone.",
+      "delete": "Delete"
+    },
+    "toast": {
+      "approved": "The project was approved.",
+      "rejected": "The project was rejected and hidden from the site.",
+      "deleted": "The project was deleted."
+    }
+  },
+  "requests": {
+    "subtitle": "Proposals that freelancers have sent to projects.",
+    "searchPlaceholder": "Search project, freelancer or employer...",
+    "filterStatus": "Proposal status",
+    "columns": {
+      "project": "Project",
+      "freelancer": "Freelancer",
+      "employer": "Employer",
+      "price": "Proposed price",
+      "duration": "Duration",
+      "status": "Status",
+      "sent": "Sent on"
+    },
+    "details": {
+      "title": "Proposal details",
+      "message": "Freelancer's description",
+      "decided": "Decision date",
+      "chat": "Chat",
+      "chatCreated": "Created",
+      "chatNone": "None",
+      "agreement": "Agreement status"
+    },
+    "agreement": {
+      "none": "No agreement",
+      "proposed": "Awaiting approval",
+      "agreed": "Agreed"
+    },
+    "confirm": {
+      "deleteTitle": "Delete proposal",
+      "deleteText": "Delete the proposal from '{freelancer}' for the project '{project}'? If it was accepted, its chat is deleted too and the project reopens.",
+      "delete": "Delete"
+    },
+    "toast": {
+      "deleted": "The proposal was deleted."
+    }
+  },
+  "messages": {
+    "subtitle": "Messages sent from the 'Contact us' page.",
+    "searchPlaceholder": "Search name, email, subject or message text...",
+    "filterStatus": "Message status",
+    "unreadCount": "{count} unread messages",
+    "columns": {
+      "sender": "Sender",
+      "subject": "Subject",
+      "date": "Date",
+      "status": "Status"
+    },
+    "status": {
+      "unread": "Unread",
+      "read": "Read"
+    },
+    "actions": {
+      "markRead": "Mark as read",
+      "markUnread": "Mark as unread"
+    },
+    "details": {
+      "title": "Message",
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "date": "Sent on",
+      "message": "Message"
+    },
+    "confirm": {
+      "deleteTitle": "Delete message",
+      "deleteText": "Delete the message '{subject}'? This cannot be undone.",
+      "delete": "Delete"
+    },
+    "toast": {
+      "deleted": "The message was deleted.",
+      "read": "Marked as read.",
+      "unread": "Marked as unread."
+    }
+  },
+  "reviews": {
+    "subtitle": "Approve or reject user reviews. Only approved reviews are shown on the home page.",
+    "searchPlaceholder": "Search name, role or review text...",
+    "filterStatus": "Review status",
+    "columns": {
+      "author": "Author",
+      "rating": "Rating",
+      "text": "Review",
+      "status": "Status"
+    },
+    "status": {
+      "approved": "Approved",
+      "rejected": "Rejected",
+      "pending": "Pending review"
+    },
+    "actions": {
+      "approve": "Approve review",
+      "reject": "Reject review"
+    },
+    "confirm": {
+      "deleteTitle": "Delete review",
+      "deleteText": "Delete the review by '{name}'? This cannot be undone.",
+      "delete": "Delete"
+    },
+    "toast": {
+      "approved": "The review was approved and is shown on the home page.",
+      "rejected": "The review was rejected and hidden from the home page.",
+      "deleted": "The review was deleted."
+    }
+  },
+  "stats": {
+    "subtitle": "Analytical indicators and charts for Karyab (demo data).",
+    "percent": "{value}%",
+    "cards": {
+      "avgBudget": "Average project budget",
+      "totalBudget": "Total project budgets",
+      "avgProposal": "Average proposed price",
+      "acceptRate": "Proposal acceptance rate",
+      "chats": "Chats created",
+      "agreements": "Finalized agreements"
+    },
+    "charts": {
+      "usersByRole": "Users by role",
+      "revenueByPlan": "Hypothetical revenue by plan",
+      "purchases": "{count} purchases",
+      "activity": "Monthly activity",
+      "activitySub": "New projects and proposals sent",
+      "projectsSeries": "Projects",
+      "proposalsSeries": "Proposals"
+    },
+    "top": {
+      "employers": "Top employers",
+      "employersSub": "Most projects",
+      "freelancers": "Top freelancers",
+      "freelancersSub": "Most proposals",
+      "projectsUnit": "{count} projects",
+      "requestsUnit": "{count} proposals"
+    }
+  },
+  "settings": {
+    "subtitle": "Account details, data management and sensitive actions.",
+    "account": {
+      "title": "Admin account",
+      "username": "Username",
+      "name": "Display name",
+      "note": "The username and password are changed in the admin.json file and cannot be edited here."
+    },
+    "data": {
+      "title": "Site data",
+      "subtitle": "All data is stored only in this browser's storage.",
+      "key": "Collection",
+      "count": "Items",
+      "size": "Size",
+      "kb": "{count} KB",
+      "total": "Total",
+      "export": "Download backup (JSON)",
+      "exportNote": "Passwords, profile photos and resume contents are not included in the backup file.",
+      "exported": "The backup file is ready.",
+      "keys": {
+        "jobs": "Listings",
+        "users": "Users",
+        "requests": "Proposals",
+        "reviews": "Reviews",
+        "messages": "Contact messages",
+        "conversations": "Chats",
+        "chat_messages": "Chat messages",
+        "payments": "Demo payments"
+      }
+    },
+    "danger": {
+      "title": "Sensitive actions",
+      "restoreTitle": "Restore sample data",
+      "restoreText": "Sample listings, reviews, proposals and users go back to their initial state, and chats and demo payments are cleared. Projects you created yourself are deleted.",
+      "restore": "Restore",
+      "restoreConfirmTitle": "Restore sample data",
+      "restoreConfirmText": "Restore the sample data to its initial state? This cannot be undone.",
+      "restored": "The sample data was restored.",
+      "clearTitle": "Clear all data",
+      "clearText": "All Karyab data in this browser, including registered users, is deleted and you are logged out of the panel. The site starts fresh with the sample data.",
+      "clear": "Clear everything",
+      "clearConfirmTitle": "Clear all data",
+      "clearConfirmText": "Are you sure? All Karyab data in this browser will be deleted."
+    }
+  }
+}

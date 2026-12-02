@@ -1,0 +1,18 @@
+.box {
+  padding: var(--space-7) var(--space-5);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-primary-dark), var(--color-primary-light));
+  box-shadow: var(--shadow-lg);
+  color: var(--color-white);
+  text-align: center;
+}
+
+.box h2 {
+  color: var(--color-white);
+}
+
+.box p {
+  max-width: 520px;
+  margin: 0 auto var(--space-5);
+  color: rgba(255, 255, 255, 0.85);
+}

@@ -1,0 +1,36 @@
+.wrap {
+  max-width: 640px;
+  margin: 0 auto var(--space-6);
+  text-align: center;
+}
+
+.start {
+  margin-inline: 0;
+  text-align: start;
+}
+
+.title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin: var(--space-2) auto 0;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-accent);
+}
+
+.start .title::after {
+  margin-inline: 0;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+}

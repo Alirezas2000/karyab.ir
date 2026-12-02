@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1, "rating": 5,
+    "name": { "fa": "سارا احمدی", "en": "Sara Ahmadi" },
+    "role": { "fa": "طراح گرافیک", "en": "Graphic Designer" },
+    "text": { "fa": "پروژه‌های مرتبط با تخصصم را سریع پیدا کردم و ارسال درخواست خیلی ساده بود.", "en": "I found projects matching my skills quickly, and sending proposals was very easy." }
+  },
+  {
+    "id": 2, "rating": 5,
+    "name": { "fa": "محمد کریمی", "en": "Mohammad Karimi" },
+    "role": { "fa": "کارفرما", "en": "Employer" },
+    "text": { "fa": "ثبت پروژه چند دقیقه بیشتر طول نکشید و همان روز چند پیشنهاد خوب گرفتم.", "en": "Posting a project took only a few minutes and I got several good offers the same day." }
+  },
+  {
+    "id": 3, "rating": 4,
+    "name": { "fa": "نگار رضایی", "en": "Negar Rezaei" },
+    "role": { "fa": "مترجم", "en": "Translator" },
+    "text": { "fa": "دسته‌بندی‌ها کامل است و فیلترها به پیدا کردن آگهی مناسب کمک زیادی می‌کنند.", "en": "The categories are comprehensive and the filters help a lot in finding the right listing." }
+  },
+  {
+    "id": 4, "rating": 5,
+    "name": { "fa": "علی نوری", "en": "Ali Nouri" },
+    "role": { "fa": "برنامه‌نویس وب", "en": "Web Developer" },
+    "text": { "fa": "چت اختصاصی بین کارفرما و کارلنسر باعث شد هماهنگی‌ها خیلی منظم‌تر شود.", "en": "The dedicated chat between employer and freelancer made coordination much more organized." }
+  },
+  {
+    "id": 5, "rating": 4,
+    "name": { "fa": "مریم صادقی", "en": "Maryam Sadeghi" },
+    "role": { "fa": "کارفرما", "en": "Employer" },
+    "text": { "fa": "پنل کارفرما ساده و مرتب است و درخواست‌ها را به‌راحتی می‌توانم بررسی کنم.", "en": "The employer panel is simple and tidy, and I can review proposals easily." }
+  },
+  {
+    "id": 5.5, "rating": 5,
+    "name": { "fa": "حسین موسوی", "en": "Hossein Mousavi" },
+    "role": { "fa": "مشاور سئو", "en": "SEO Consultant" },
+    "text": { "fa": "پلن‌های اشتراک شفاف هستند و از همان ابتدا می‌دانستم چه هزینه‌ای دارم.", "en": "The subscription plans are transparent and I knew the costs from the start." }
+  },
+  {
+    "id": 7, "rating": 5,
+    "name": { "fa": "الهام فرهادی", "en": "Elham Farhadi" },
+    "role": { "fa": "نویسنده محتوا", "en": "Content Writer" },
+    "text": { "fa": "طراحی سایت تمیز و سریع است و روی موبایل هم عالی کار می‌کند.", "en": "The site design is clean and fast, and it works great on mobile too." }
+  },
+  {
+    "id": 8, "rating": 4,
+    "name": { "fa": "پوریا امینی", "en": "Pouria Amini" },
+    "role": { "fa": "کارفرما", "en": "Employer" },
+    "text": { "fa": "برای پیدا کردن نیروی پاره‌وقت تجربه خوبی بود و تنوع آگهی‌ها زیاد است.", "en": "A good experience for finding part-time help, with a wide variety of listings." }
+  }
+]

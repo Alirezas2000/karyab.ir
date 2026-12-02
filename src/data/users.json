@@ -1,0 +1,128 @@
+[
+  {
+    "id": "emp-1", "role": "employer", "phone": "09120000001",
+    "firstName": { "fa": "رضا", "en": "Reza" }, "lastName": { "fa": "حسینی", "en": "Hosseini" },
+    "companyName": { "fa": "شرکت نوین‌افزار", "en": "NovinAfzar Co." },
+    "createdAt": "2026-09-01"
+  },
+  {
+    "id": "emp-2", "role": "employer", "phone": "09120000002",
+    "firstName": { "fa": "لیلا", "en": "Leila" }, "lastName": { "fa": "رحیمی", "en": "Rahimi" },
+    "companyName": { "fa": "استودیو رنگین", "en": "Rangin Studio" },
+    "createdAt": "2026-09-03"
+  },
+  {
+    "id": "emp-3", "role": "employer", "phone": "09120000003",
+    "firstName": { "fa": "امیر", "en": "Amir" }, "lastName": { "fa": "طاهری", "en": "Taheri" },
+    "companyName": { "fa": "فروشگاه آنلاین بازارک", "en": "Bazarak Online Store" },
+    "createdAt": "2026-09-05"
+  },
+  {
+    "id": "emp-4", "role": "employer", "phone": "09120000004",
+    "firstName": { "fa": "زهرا", "en": "Zahra" }, "lastName": { "fa": "مرادی", "en": "Moradi" },
+    "companyName": { "fa": "آموزشگاه دانش‌پژوه", "en": "Danesh Academy" },
+    "createdAt": "2026-09-08"
+  },
+  {
+    "id": "emp-5", "role": "employer", "phone": "09120000005",
+    "firstName": { "fa": "کاوه", "en": "Kaveh" }, "lastName": { "fa": "شیرازی", "en": "Shirazi" },
+    "companyName": { "fa": "گروه ساختمانی آرمان", "en": "Arman Construction Group" },
+    "createdAt": "2026-09-10"
+  },
+  {
+    "id": "emp-6", "role": "employer", "phone": "09120000006",
+    "firstName": { "fa": "نسرین", "en": "Nasrin" }, "lastName": { "fa": "جعفری", "en": "Jafari" },
+    "companyName": { "fa": "کلینیک رادمهر", "en": "Radmehr Clinic" },
+    "createdAt": "2026-09-12"
+  },
+  {
+    "id": "fl-1", "role": "freelancer", "phone": "09130000001",
+    "firstName": { "fa": "سارا", "en": "Sara" }, "lastName": { "fa": "احمدی", "en": "Ahmadi" },
+    "title": { "fa": "طراح گرافیک و برند", "en": "Graphic & Brand Designer" },
+    "categoryId": "graphic",
+    "skills": { "fa": ["ایلاستریتور", "فتوشاپ", "برندینگ"], "en": ["Illustrator", "Photoshop", "Branding"] },
+    "bio": { "fa": "طراح گرافیک با تمرکز بر هویت بصری برندهای کوچک.", "en": "Graphic designer focused on visual identity for small brands." },
+    "createdAt": "2026-09-15"
+  },
+  {
+    "id": "fl-2", "role": "freelancer", "phone": "09130000002",
+    "firstName": { "fa": "علی", "en": "Ali" }, "lastName": { "fa": "نوری", "en": "Nouri" },
+    "title": { "fa": "توسعه‌دهنده وب", "en": "Web Developer" },
+    "categoryId": "it",
+    "skills": { "fa": ["React", "JavaScript", "CSS"], "en": ["React", "JavaScript", "CSS"] },
+    "bio": { "fa": "توسعه‌دهنده فرانت‌اند علاقه‌مند به رابط‌های ساده و سریع.", "en": "Front-end developer who likes simple, fast interfaces." },
+    "createdAt": "2026-09-16"
+  },
+  {
+    "id": "fl-3", "role": "freelancer", "phone": "09130000003",
+    "firstName": { "fa": "نگار", "en": "Negar" }, "lastName": { "fa": "رضایی", "en": "Rezaei" },
+    "title": { "fa": "مترجم انگلیسی به فارسی", "en": "English to Persian Translator" },
+    "categoryId": "translation",
+    "skills": { "fa": ["ترجمه تخصصی", "ویراستاری"], "en": ["Technical Translation", "Editing"] },
+    "bio": { "fa": "مترجم متون فنی و نرم‌افزاری با سابقه ترجمه مستندات.", "en": "Translator of technical and software texts with documentation experience." },
+    "createdAt": "2026-09-18"
+  },
+  {
+    "id": "fl-4", "role": "freelancer", "phone": "09130000004",
+    "firstName": { "fa": "حسین", "en": "Hossein" }, "lastName": { "fa": "موسوی", "en": "Mousavi" },
+    "title": { "fa": "مشاور سئو", "en": "SEO Consultant" },
+    "categoryId": "marketing",
+    "skills": { "fa": ["سئو", "گوگل ادز", "تحلیل داده"], "en": ["SEO", "Google Ads", "Data Analysis"] },
+    "bio": { "fa": "مشاور سئو و تبلیغات آنلاین برای کسب‌وکارهای کوچک.", "en": "SEO and online advertising consultant for small businesses." },
+    "createdAt": "2026-09-20"
+  },
+  {
+    "id": "fl-5", "role": "freelancer", "phone": "09130000005",
+    "firstName": { "fa": "الهام", "en": "Elham" }, "lastName": { "fa": "فرهادی", "en": "Farhadi" },
+    "title": { "fa": "نویسنده محتوا", "en": "Content Writer" },
+    "categoryId": "content",
+    "skills": { "fa": ["نویسندگی", "سئوی محتوا", "پژوهش"], "en": ["Writing", "SEO Writing", "Research"] },
+    "bio": { "fa": "نویسنده مقالات فناوری و آموزشی به زبان ساده.", "en": "Writer of technology and educational articles in plain language." },
+    "createdAt": "2026-09-21"
+  },
+  {
+    "id": "fl-6", "role": "freelancer", "phone": "09130000006",
+    "firstName": { "fa": "مهدی", "en": "Mehdi" }, "lastName": { "fa": "خسروی", "en": "Khosravi" },
+    "title": { "fa": "حسابدار مالی", "en": "Financial Accountant" },
+    "categoryId": "accounting",
+    "skills": { "fa": ["حسابداری مالی", "اکسل", "تهیه تراز"], "en": ["Financial Accounting", "Excel", "Trial Balance"] },
+    "bio": { "fa": "حسابدار با تجربه در دفترداری و گزارش‌های ماهانه.", "en": "Accountant experienced in bookkeeping and monthly reporting." },
+    "createdAt": "2026-09-23"
+  },
+  {
+    "id": "fl-7", "role": "freelancer", "phone": "09130000007",
+    "firstName": { "fa": "فاطمه", "en": "Fatemeh" }, "lastName": { "fa": "ابراهیمی", "en": "Ebrahimi" },
+    "title": { "fa": "مدرس ریاضی", "en": "Math Tutor" },
+    "categoryId": "education",
+    "skills": { "fa": ["ریاضی", "تدریس آنلاین"], "en": ["Mathematics", "Online Teaching"] },
+    "bio": { "fa": "مدرس ریاضی دبیرستان با تجربه کلاس‌های آنلاین.", "en": "High-school math tutor with online class experience." },
+    "createdAt": "2026-09-25"
+  },
+  {
+    "id": "fl-8", "role": "freelancer", "phone": "09130000008",
+    "firstName": { "fa": "پریسا", "en": "Parisa" }, "lastName": { "fa": "مقدم", "en": "Moghadam" },
+    "title": { "fa": "کارشناس پشتیبانی مشتریان", "en": "Customer Support Specialist" },
+    "categoryId": "support",
+    "skills": { "fa": ["پاسخ‌گویی", "تایپ سریع", "سی‌آر‌ام"], "en": ["Customer Care", "Fast Typing", "CRM"] },
+    "bio": { "fa": "پشتیبان چت و تلفن با تمرکز بر رضایت مشتری.", "en": "Chat and phone support focused on customer satisfaction." },
+    "createdAt": "2026-09-27"
+  },
+  {
+    "id": "fl-9", "role": "freelancer", "phone": "09130000009",
+    "firstName": { "fa": "آرش", "en": "Arash" }, "lastName": { "fa": "بهرامی", "en": "Bahrami" },
+    "title": { "fa": "مدلساز سه‌بعدی و معمار", "en": "3D Modeler & Architect" },
+    "categoryId": "engineering",
+    "skills": { "fa": ["اتوکد", "اسکچاپ", "رویت"], "en": ["AutoCAD", "SketchUp", "Revit"] },
+    "bio": { "fa": "معمار و مدلساز سه‌بعدی پروژه‌های مسکونی و اداری.", "en": "Architect and 3D modeler for residential and office projects." },
+    "createdAt": "2026-09-28"
+  },
+  {
+    "id": "fl-10", "role": "freelancer", "phone": "09130000010",
+    "firstName": { "fa": "سینا", "en": "Sina" }, "lastName": { "fa": "هاشمی", "en": "Hashemi" },
+    "title": { "fa": "کارشناس فروش", "en": "Sales Specialist" },
+    "categoryId": "sales",
+    "skills": { "fa": ["مذاکره", "فروش تلفنی", "سی‌آر‌ام"], "en": ["Negotiation", "Telesales", "CRM"] },
+    "bio": { "fa": "کارشناس فروش با تجربه در فروش تلفنی و سازمانی.", "en": "Sales specialist with telesales and B2B experience." },
+    "createdAt": "2026-09-30"
+  }
+]

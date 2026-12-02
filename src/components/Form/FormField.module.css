@@ -1,0 +1,105 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-primary-dark);
+}
+
+.inputWrap {
+  position: relative;
+}
+
+.control {
+  width: 100%;
+  padding: 13px var(--space-4);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: #fcfbff;
+  color: var(--color-text);
+  transition: border-color var(--transition), box-shadow var(--transition),
+    background var(--transition);
+}
+
+textarea.control {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.control::placeholder {
+  color: #a79fc0;
+}
+
+.control:hover {
+  border-color: #cdbff0;
+}
+
+.control:focus {
+  outline: 0;
+  border-color: var(--color-primary-light);
+  background: var(--color-white);
+  box-shadow: 0 0 0 4px rgba(128, 16, 224, 0.12);
+}
+
+.hasIcon {
+  padding-inline-start: 46px;
+}
+
+.hasAdornment {
+  padding-inline-end: 48px;
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 14px;
+  transform: translateY(-50%);
+  display: flex;
+  color: var(--color-text-muted);
+  pointer-events: none;
+  transition: color var(--transition);
+}
+
+/* برای فیلدهای چپ‌به‌راست (مثل موبایل) در صفحه راست‌به‌چپ */
+.iconLeft {
+  inset-inline-start: auto;
+  left: 14px;
+}
+
+.inputWrap:focus-within .icon {
+  color: var(--color-primary-light);
+}
+
+.adornment {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: var(--space-2);
+  display: flex;
+  align-items: center;
+}
+
+.invalid {
+  border-color: var(--color-danger);
+  background: #fffafa;
+}
+
+.invalid:focus {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 4px rgba(214, 58, 26, 0.12);
+}
+
+.error {
+  margin: 0;
+  color: var(--color-danger);
+  font-size: 0.83rem;
+}
+
+.hint {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}

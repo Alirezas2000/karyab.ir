@@ -1,0 +1,23 @@
+.sender {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+
+.sender bdi {
+  color: var(--a-muted);
+  font-size: 0.8rem;
+}
+
+.subject {
+  display: block;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.unreadRow {
+  background: #fffaf0;
+  font-weight: 600;
+}

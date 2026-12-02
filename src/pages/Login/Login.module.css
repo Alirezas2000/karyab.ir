@@ -1,0 +1,56 @@
+.demo {
+  margin-top: var(--space-5);
+  padding: var(--space-4);
+  border: 1.5px dashed #cdbff0;
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, #faf7ff, var(--color-bg));
+}
+
+.demoHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.demoTag {
+  padding: 1px var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--gradient-accent);
+  color: var(--color-white);
+  font-family: var(--font-en);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.demo p {
+  margin: var(--space-2) 0 var(--space-3);
+  color: var(--color-text-muted);
+  font-size: 0.85rem;
+}
+
+.demoButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.chip {
+  flex: 1;
+  padding: 9px var(--space-3);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: border-color var(--transition), background var(--transition),
+    transform var(--transition-fast);
+}
+
+.chip:hover {
+  border-color: var(--color-primary-light);
+  background: var(--color-bg);
+  transform: translateY(-1px);
+}

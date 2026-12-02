@@ -1,0 +1,272 @@
+[
+  {
+    "id": "it", "icon": "Code",
+    "name": { "fa": "برنامه‌نویسی و فناوری اطلاعات", "en": "Programming & IT" },
+    "subcategories": [
+      { "id": "web-dev", "name": { "fa": "توسعه وب", "en": "Web Development" } },
+      { "id": "mobile-dev", "name": { "fa": "توسعه اپلیکیشن موبایل", "en": "Mobile App Development" } },
+      { "id": "network-support", "name": { "fa": "پشتیبانی شبکه و سرور", "en": "Network & Server Support" } }
+    ]
+  },
+  {
+    "id": "graphic", "icon": "Palette",
+    "name": { "fa": "طراحی گرافیک و هنرهای دیجیتال", "en": "Graphic Design & Digital Arts" },
+    "subcategories": [
+      { "id": "logo-branding", "name": { "fa": "لوگو و هویت بصری", "en": "Logo & Branding" } },
+      { "id": "ui-ux", "name": { "fa": "طراحی رابط و تجربه کاربری", "en": "UI/UX Design" } },
+      { "id": "illustration", "name": { "fa": "تصویرسازی", "en": "Illustration" } }
+    ]
+  },
+  {
+    "id": "marketing", "icon": "Megaphone",
+    "name": { "fa": "بازاریابی و دیجیتال مارکتینگ", "en": "Marketing & Digital Marketing" },
+    "subcategories": [
+      { "id": "seo", "name": { "fa": "سئو", "en": "SEO" } },
+      { "id": "social-media", "name": { "fa": "مدیریت شبکه‌های اجتماعی", "en": "Social Media Management" } },
+      { "id": "online-ads", "name": { "fa": "تبلیغات آنلاین", "en": "Online Advertising" } }
+    ]
+  },
+  {
+    "id": "sales", "icon": "ShoppingCart",
+    "name": { "fa": "فروش و بازرگانی", "en": "Sales & Commerce" },
+    "subcategories": [
+      { "id": "telesales", "name": { "fa": "فروش تلفنی", "en": "Telesales" } },
+      { "id": "b2b-sales", "name": { "fa": "فروش سازمانی", "en": "B2B Sales" } },
+      { "id": "retail-sales", "name": { "fa": "فروش خرده‌فروشی", "en": "Retail Sales" } }
+    ]
+  },
+  {
+    "id": "accounting", "icon": "Calculator",
+    "name": { "fa": "حسابداری و امور مالی", "en": "Accounting & Finance" },
+    "subcategories": [
+      { "id": "bookkeeping", "name": { "fa": "دفترداری", "en": "Bookkeeping" } },
+      { "id": "tax", "name": { "fa": "مالیات", "en": "Tax" } },
+      { "id": "financial-reports", "name": { "fa": "گزارش‌های مالی", "en": "Financial Reports" } }
+    ]
+  },
+  {
+    "id": "hr", "icon": "Users",
+    "name": { "fa": "مدیریت و منابع انسانی", "en": "Management & HR" },
+    "subcategories": [
+      { "id": "recruitment", "name": { "fa": "جذب و استخدام", "en": "Recruitment" } },
+      { "id": "hr-training", "name": { "fa": "آموزش نیروی انسانی", "en": "HR Training" } },
+      { "id": "payroll", "name": { "fa": "حقوق و دستمزد", "en": "Payroll" } }
+    ]
+  },
+  {
+    "id": "admin", "icon": "ClipboardList",
+    "name": { "fa": "امور اداری و دفتری", "en": "Administrative & Office" },
+    "subcategories": [
+      { "id": "data-entry", "name": { "fa": "ورود اطلاعات", "en": "Data Entry" } },
+      { "id": "secretary", "name": { "fa": "منشی‌گری", "en": "Secretarial Work" } },
+      { "id": "archive", "name": { "fa": "بایگانی", "en": "Archiving" } }
+    ]
+  },
+  {
+    "id": "engineering", "icon": "Ruler",
+    "name": { "fa": "مهندسی و معماری", "en": "Engineering & Architecture" },
+    "subcategories": [
+      { "id": "architecture", "name": { "fa": "معماری", "en": "Architecture" } },
+      { "id": "mechanical", "name": { "fa": "مهندسی مکانیک", "en": "Mechanical Engineering" } },
+      { "id": "electrical", "name": { "fa": "مهندسی برق", "en": "Electrical Engineering" } }
+    ]
+  },
+  {
+    "id": "medical", "icon": "Stethoscope",
+    "name": { "fa": "پزشکی و پیراپزشکی", "en": "Medical & Paramedical" },
+    "subcategories": [
+      { "id": "nursing", "name": { "fa": "پرستاری", "en": "Nursing" } },
+      { "id": "clinic-admin", "name": { "fa": "امور مطب و کلینیک", "en": "Clinic Administration" } },
+      { "id": "physiotherapy", "name": { "fa": "فیزیوتراپی", "en": "Physiotherapy" } }
+    ]
+  },
+  {
+    "id": "education", "icon": "GraduationCap",
+    "name": { "fa": "آموزش و پژوهش", "en": "Education & Research" },
+    "subcategories": [
+      { "id": "tutoring", "name": { "fa": "تدریس خصوصی", "en": "Private Tutoring" } },
+      { "id": "research", "name": { "fa": "پژوهش", "en": "Research" } },
+      { "id": "course-design", "name": { "fa": "طراحی دوره آموزشی", "en": "Course Design" } }
+    ]
+  },
+  {
+    "id": "content", "icon": "Pencil",
+    "name": { "fa": "تولید محتوا و نویسندگی", "en": "Content & Writing" },
+    "subcategories": [
+      { "id": "article-writing", "name": { "fa": "مقاله‌نویسی", "en": "Article Writing" } },
+      { "id": "copywriting", "name": { "fa": "کپی‌رایتینگ", "en": "Copywriting" } },
+      { "id": "video-script", "name": { "fa": "فیلم‌نامه و سناریو", "en": "Scripts & Scenarios" } }
+    ]
+  },
+  {
+    "id": "translation", "icon": "Languages",
+    "name": { "fa": "ترجمه و زبان", "en": "Translation & Languages" },
+    "subcategories": [
+      { "id": "doc-translation", "name": { "fa": "ترجمه متن و مستندات", "en": "Document Translation" } },
+      { "id": "interpretation", "name": { "fa": "مترجمی همزمان", "en": "Interpretation" } },
+      { "id": "proofreading", "name": { "fa": "ویراستاری", "en": "Proofreading" } }
+    ]
+  },
+  {
+    "id": "legal", "icon": "Scale",
+    "name": { "fa": "حقوق و وکالت", "en": "Legal & Law" },
+    "subcategories": [
+      { "id": "contracts", "name": { "fa": "تنظیم قرارداد", "en": "Contract Drafting" } },
+      { "id": "legal-consulting", "name": { "fa": "مشاوره حقوقی", "en": "Legal Consulting" } },
+      { "id": "case-filing", "name": { "fa": "تنظیم دادخواست", "en": "Case Filing" } }
+    ]
+  },
+  {
+    "id": "industry", "icon": "Factory",
+    "name": { "fa": "صنعت و تولید", "en": "Industry & Manufacturing" },
+    "subcategories": [
+      { "id": "production-line", "name": { "fa": "خط تولید", "en": "Production Line" } },
+      { "id": "quality-control", "name": { "fa": "کنترل کیفیت", "en": "Quality Control" } },
+      { "id": "machine-operation", "name": { "fa": "اپراتوری دستگاه", "en": "Machine Operation" } }
+    ]
+  },
+  {
+    "id": "construction", "icon": "HardHat",
+    "name": { "fa": "ساختمان و عمران", "en": "Construction & Civil Works" },
+    "subcategories": [
+      { "id": "site-supervision", "name": { "fa": "نظارت کارگاهی", "en": "Site Supervision" } },
+      { "id": "renovation", "name": { "fa": "بازسازی", "en": "Renovation" } },
+      { "id": "estimation", "name": { "fa": "متره و برآورد", "en": "Quantity Estimation" } }
+    ]
+  },
+  {
+    "id": "logistics", "icon": "Truck",
+    "name": { "fa": "حمل‌ونقل و لجستیک", "en": "Transport & Logistics" },
+    "subcategories": [
+      { "id": "delivery", "name": { "fa": "ارسال و تحویل", "en": "Delivery" } },
+      { "id": "warehouse", "name": { "fa": "انبارداری", "en": "Warehousing" } },
+      { "id": "supply-chain", "name": { "fa": "زنجیره تأمین", "en": "Supply Chain" } }
+    ]
+  },
+  {
+    "id": "food", "icon": "UtensilsCrossed",
+    "name": { "fa": "رستوران و صنایع غذایی", "en": "Restaurant & Food Industry" },
+    "subcategories": [
+      { "id": "cooking", "name": { "fa": "آشپزی", "en": "Cooking" } },
+      { "id": "catering", "name": { "fa": "کترینگ", "en": "Catering" } },
+      { "id": "food-production", "name": { "fa": "تولید مواد غذایی", "en": "Food Production" } }
+    ]
+  },
+  {
+    "id": "tourism", "icon": "Hotel",
+    "name": { "fa": "گردشگری و هتلداری", "en": "Tourism & Hospitality" },
+    "subcategories": [
+      { "id": "tour-guide", "name": { "fa": "راهنمای تور", "en": "Tour Guide" } },
+      { "id": "reception", "name": { "fa": "پذیرش هتل", "en": "Hotel Reception" } },
+      { "id": "travel-planning", "name": { "fa": "برنامه‌ریزی سفر", "en": "Travel Planning" } }
+    ]
+  },
+  {
+    "id": "support", "icon": "Headset",
+    "name": { "fa": "خدمات و پشتیبانی مشتریان", "en": "Customer Service & Support" },
+    "subcategories": [
+      { "id": "chat-support", "name": { "fa": "پشتیبانی چت", "en": "Chat Support" } },
+      { "id": "phone-support", "name": { "fa": "پشتیبانی تلفنی", "en": "Phone Support" } },
+      { "id": "helpdesk", "name": { "fa": "میز خدمت", "en": "Helpdesk" } }
+    ]
+  },
+  {
+    "id": "repair", "icon": "Wrench",
+    "name": { "fa": "تعمیرات و فنی", "en": "Repairs & Technical" },
+    "subcategories": [
+      { "id": "electronics-repair", "name": { "fa": "تعمیر لوازم الکترونیکی", "en": "Electronics Repair" } },
+      { "id": "appliance-repair", "name": { "fa": "تعمیر لوازم خانگی", "en": "Appliance Repair" } },
+      { "id": "vehicle-repair", "name": { "fa": "تعمیر خودرو", "en": "Vehicle Repair" } }
+    ]
+  },
+  {
+    "id": "agriculture", "icon": "Sprout",
+    "name": { "fa": "کشاورزی و دامپروری", "en": "Agriculture & Livestock" },
+    "subcategories": [
+      { "id": "farming", "name": { "fa": "زراعت و باغبانی", "en": "Farming & Gardening" } },
+      { "id": "livestock", "name": { "fa": "دامپروری", "en": "Livestock" } },
+      { "id": "greenhouse", "name": { "fa": "گلخانه", "en": "Greenhouse" } }
+    ]
+  },
+  {
+    "id": "science", "icon": "FlaskConical",
+    "name": { "fa": "علوم و آزمایشگاه", "en": "Science & Laboratory" },
+    "subcategories": [
+      { "id": "lab-analysis", "name": { "fa": "آنالیز آزمایشگاهی", "en": "Lab Analysis" } },
+      { "id": "research-assist", "name": { "fa": "دستیار پژوهشی", "en": "Research Assistant" } },
+      { "id": "quality-testing", "name": { "fa": "آزمون کیفیت", "en": "Quality Testing" } }
+    ]
+  },
+  {
+    "id": "banking", "icon": "Landmark",
+    "name": { "fa": "بیمه و بانکداری", "en": "Insurance & Banking" },
+    "subcategories": [
+      { "id": "insurance-sales", "name": { "fa": "فروش بیمه", "en": "Insurance Sales" } },
+      { "id": "banking-services", "name": { "fa": "خدمات بانکی", "en": "Banking Services" } },
+      { "id": "claims", "name": { "fa": "رسیدگی به خسارت", "en": "Claims Handling" } }
+    ]
+  },
+  {
+    "id": "procurement", "icon": "Package",
+    "name": { "fa": "خرید و تدارکات", "en": "Procurement & Purchasing" },
+    "subcategories": [
+      { "id": "purchasing", "name": { "fa": "خرید کالا", "en": "Purchasing" } },
+      { "id": "vendor-management", "name": { "fa": "مدیریت تأمین‌کنندگان", "en": "Vendor Management" } },
+      { "id": "tendering", "name": { "fa": "مناقصه و مزایده", "en": "Tendering" } }
+    ]
+  },
+  {
+    "id": "sports", "icon": "Dumbbell",
+    "name": { "fa": "ورزش و تناسب اندام", "en": "Sports & Fitness" },
+    "subcategories": [
+      { "id": "personal-training", "name": { "fa": "مربیگری شخصی", "en": "Personal Training" } },
+      { "id": "group-classes", "name": { "fa": "کلاس‌های گروهی", "en": "Group Classes" } },
+      { "id": "sports-coaching", "name": { "fa": "مربی‌گری ورزشی", "en": "Sports Coaching" } }
+    ]
+  },
+  {
+    "id": "beauty", "icon": "Scissors",
+    "name": { "fa": "زیبایی و آرایشگری", "en": "Beauty & Hairdressing" },
+    "subcategories": [
+      { "id": "hairstyling", "name": { "fa": "آرایش مو", "en": "Hairstyling" } },
+      { "id": "makeup", "name": { "fa": "میکاپ", "en": "Makeup" } },
+      { "id": "skincare", "name": { "fa": "مراقبت پوست", "en": "Skincare" } }
+    ]
+  },
+  {
+    "id": "real-estate", "icon": "Building2",
+    "name": { "fa": "املاک و مستغلات", "en": "Real Estate" },
+    "subcategories": [
+      { "id": "sales-agent", "name": { "fa": "مشاور املاک", "en": "Real Estate Agent" } },
+      { "id": "property-management", "name": { "fa": "مدیریت ملک", "en": "Property Management" } },
+      { "id": "valuation", "name": { "fa": "ارزیابی ملک", "en": "Property Valuation" } }
+    ]
+  },
+  {
+    "id": "security", "icon": "ShieldCheck",
+    "name": { "fa": "امنیت و حراست", "en": "Security & Safety" },
+    "subcategories": [
+      { "id": "guard", "name": { "fa": "نگهبانی", "en": "Guard Service" } },
+      { "id": "cctv", "name": { "fa": "دوربین مداربسته", "en": "CCTV" } },
+      { "id": "safety-inspection", "name": { "fa": "بازرسی ایمنی", "en": "Safety Inspection" } }
+    ]
+  },
+  {
+    "id": "home-business", "icon": "Store",
+    "name": { "fa": "مشاغل خانگی", "en": "Home-Based Businesses" },
+    "subcategories": [
+      { "id": "handmade", "name": { "fa": "صنایع‌دستی", "en": "Handmade Crafts" } },
+      { "id": "home-catering", "name": { "fa": "پخت و فروش خانگی", "en": "Home Catering" } },
+      { "id": "home-tailoring", "name": { "fa": "خیاطی", "en": "Tailoring" } }
+    ]
+  },
+  {
+    "id": "other", "icon": "Layers",
+    "name": { "fa": "سایر مشاغل", "en": "Other Jobs" },
+    "subcategories": [
+      { "id": "general-tasks", "name": { "fa": "کارهای متفرقه", "en": "General Tasks" } },
+      { "id": "general-consulting", "name": { "fa": "مشاوره عمومی", "en": "General Consulting" } },
+      { "id": "custom-request", "name": { "fa": "درخواست‌های خاص", "en": "Custom Requests" } }
+    ]
+  }
+]

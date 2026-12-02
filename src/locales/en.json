@@ -1,0 +1,635 @@
+{
+  "meta": {
+    "title": "Karyab | Jobs & Freelance Platform"
+  },
+  "brand": {
+    "name": "Karyab",
+    "tagline": "Jobs & Freelance Platform"
+  },
+  "common": {
+    "toman": "Toman",
+    "days": "{count} days",
+    "viewDetails": "View details",
+    "reset": "Clear filters",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "jobsCount": "{count} jobs",
+    "close": "Close"
+  },
+  "validation": {
+    "required": "This field is required.",
+    "email": "The email address is not valid.",
+    "minLength": "Please enter at least {min} characters.",
+    "phone": "The mobile number must start with 09 and have 11 digits.",
+    "passwordMin": "The password must be at least {min} characters.",
+    "passwordMatch": "The password confirmation does not match.",
+    "number": "Please enter a valid number.",
+    "range": "The value must be between {min} and {max}.",
+    "otp": "The verification code must be 4 digits."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "register": "Sign up",
+    "createProject": "Post a project",
+    "menu": "Menu"
+  },
+  "lang": {
+    "fa": "فارسی",
+    "en": "English",
+    "switchTo": "Switch language"
+  },
+  "roles": {
+    "employer": "Employer",
+    "freelancer": "Freelancer"
+  },
+  "userMenu": {
+    "label": "User menu",
+    "viewProfile": "View profile",
+    "editProfile": "Edit information",
+    "logout": "Log out"
+  },
+  "auth": {
+    "demoWarning": "Demo version: do not enter your real password. Choose a fake one; nothing is sent to a server and everything stays in your browser.",
+    "phone": "Mobile number",
+    "phonePlaceholder": "09123456789",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "panel": {
+      "title": "Your next opportunity is one sign-up away",
+      "text": "Find projects on Karyab or hand yours to an expert.",
+      "point1": "Quick sign-up in four simple steps",
+      "point2": "30 job categories and real listing search",
+      "point3": "Private chat between employer and freelancer"
+    },
+    "steps": {
+      "phone": "Mobile",
+      "verify": "Code",
+      "details": "Details",
+      "role": "Role"
+    },
+    "login": {
+      "title": "Log in to Karyab",
+      "subtitle": "Enter your mobile number and password.",
+      "submit": "Log in",
+      "noAccount": "Don't have an account?",
+      "goRegister": "Sign up",
+      "invalid": "The mobile number or password is incorrect.",
+      "blocked": "This account has been blocked.",
+      "demoTitle": "Demo accounts",
+      "demoText": "For testing you can use the fictional accounts below. Password for all demo accounts: {password}",
+      "demoEmployer": "Demo employer",
+      "demoFreelancer": "Demo freelancer"
+    },
+    "register": {
+      "title": "Sign up for Karyab",
+      "subtitle": "To get started, enter your mobile number.",
+      "submit": "Send verification code",
+      "haveAccount": "Already registered?",
+      "goLogin": "Log in",
+      "phoneExists": "This number is already registered. Please log in."
+    },
+    "otp": {
+      "title": "Verification code",
+      "subtitle": "Enter the 4-digit code for {phone}.",
+      "demoNote": "Demo version: no real SMS is sent. Any 4-digit code from 1000 to 9999 is accepted.",
+      "code": "Verification code",
+      "submit": "Verify code",
+      "editPhone": "Edit number",
+      "invalid": "The code you entered is not valid."
+    },
+    "details": {
+      "title": "Account details",
+      "subtitle": "Enter your name and choose a fake password.",
+      "submit": "Continue"
+    },
+    "role": {
+      "title": "Choose your role",
+      "subtitle": "How do you want to use Karyab?",
+      "employer": "Employer",
+      "employerText": "I post projects and review proposals.",
+      "freelancer": "Freelancer",
+      "freelancerText": "I find projects and send proposals.",
+      "submit": "Complete sign-up",
+      "required": "Please choose a role."
+    },
+    "toast": {
+      "welcome": "Welcome, {name}.",
+      "registered": "You're signed up. Welcome, {name}.",
+      "loggedOut": "You have been logged out.",
+      "profileSaved": "Your information was saved.",
+      "passwordChanged": "The demo password was changed."
+    }
+  },
+  "profile": {
+    "title": "My profile",
+    "phone": "Mobile number",
+    "company": "Company",
+    "memberSince": "Member since",
+    "edit": "Edit information",
+    "demoNote": "This information is stored only in your browser."
+  },
+  "freelancer": {
+    "navProfile": "Professional profile",
+    "kb": "{count} KB",
+    "storageError": "Saving failed. Your browser storage may be full; try smaller files.",
+    "complete": {
+      "title": "Complete your freelancer profile",
+      "titleEdit": "Edit professional profile",
+      "subtitle": "Once your profile is complete, projects matching your specialty will be suggested to you.",
+      "sectionPhoto": "Profile photo",
+      "sectionPro": "Professional details",
+      "sectionExperience": "Work experience",
+      "sectionResume": "Resume (PDF)",
+      "photoHint": "A JPG, PNG or WebP image; it will be cropped to a square.",
+      "photoChoose": "Choose photo",
+      "photoChange": "Change photo",
+      "photoRemove": "Remove photo",
+      "photoType": "Only JPG, PNG or WebP images are accepted.",
+      "photoSize": "The image must be smaller than 5 MB.",
+      "photoFailed": "The image could not be read. Try another one.",
+      "specialty": "Specialty title",
+      "specialtyPlaceholder": "Example: Graphic & Brand Designer",
+      "category": "Job category",
+      "categoryPlaceholder": "Choose a category",
+      "skills": "Skills",
+      "skillsHint": "Separate skills with commas. Example: React, CSS, Figma",
+      "skillsMax": "You can enter at most {max} skills.",
+      "skillLong": "Each skill can be at most {max} characters.",
+      "bio": "About me",
+      "bioPlaceholder": "Write briefly about your experience and expertise.",
+      "experienceHint": "Optional. Up to {max} entries.",
+      "experienceItem": "Experience {number}",
+      "removeExperience": "Remove experience {number}",
+      "addExperience": "Add experience",
+      "expRole": "Role or title",
+      "expPlace": "Workplace or client",
+      "expYears": "Period (optional)",
+      "expYearsPlaceholder": "Example: 2021 - 2023",
+      "resumeHint": "A PDF file up to {max} KB.",
+      "resumeWarning": "Demo version: do not upload your real resume or personal information. The file is stored only in your browser.",
+      "resumeChoose": "Choose PDF file",
+      "resumeChange": "Change file",
+      "resumeRemove": "Remove file",
+      "resumeType": "Only PDF files are accepted.",
+      "resumeSize": "The file must be at most {max} KB.",
+      "resumeInvalid": "This file is not a valid PDF.",
+      "demoNote": "Demo version: profile information is stored only in your browser.",
+      "submit": "Save and continue",
+      "submitEdit": "Save changes",
+      "skip": "I'll do it later",
+      "success": "Your profile was saved.",
+      "fixErrors": "Please fix the errors in the form."
+    },
+    "profile": {
+      "sectionTitle": "Professional profile",
+      "specialty": "Specialty",
+      "category": "Job category",
+      "skills": "Skills",
+      "about": "About me",
+      "experience": "Work experience",
+      "noExperience": "No experience added.",
+      "resume": "Resume",
+      "downloadResume": "Download resume",
+      "noResume": "No resume uploaded.",
+      "incomplete": "Your professional profile is not complete yet.",
+      "completeNow": "Complete profile",
+      "editPro": "Edit professional profile"
+    },
+    "suggested": {
+      "forYouTitle": "Suggested projects for you",
+      "forYouSubtitle": "Picked based on the category and skills in your profile.",
+      "completePrompt": "Complete your profile so projects matching your specialty can be suggested.",
+      "completeButton": "Complete profile"
+    }
+  },
+  "createProject": {
+    "title": "Create a new project",
+    "subtitle": "Post your project and let freelancers send proposals for it.",
+    "name": "Project name",
+    "namePlaceholder": "Example: Logo design for a store",
+    "category": "Project category",
+    "categoryPlaceholder": "Choose a category",
+    "description": "Description",
+    "skills": "Required skills",
+    "skillsHint": "Separate skills with commas. Example: Illustrator, Typography",
+    "skillsMax": "You can enter at most {max} skills.",
+    "skillLong": "Each skill can be at most {max} characters.",
+    "duration": "Duration (days)",
+    "price": "Budget (Toman)",
+    "submit": "Post project",
+    "success": "Your project was posted successfully.",
+    "fixErrors": "Please fix the errors in the form.",
+    "demoNote": "Demo version: the project is stored only in your browser and is not sent to anyone."
+  },
+  "editProfile": {
+    "title": "Edit information",
+    "subtitle": "Change your name, mobile number and demo password.",
+    "personalTitle": "Personal information",
+    "passwordTitle": "Change password (demo)",
+    "passwordHint": "Leave this section empty if you don't want to change the password.",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "save": "Save changes",
+    "cancel": "Cancel",
+    "wrongCurrent": "The current password is incorrect.",
+    "storage": "Saving failed. Your browser storage may be full.",
+    "phoneExists": "This number is registered to another account."
+  },
+  "footer": {
+    "rights": "All rights reserved to Karyab.",
+    "demo": "Demo version: no real authentication or payment is performed."
+  },
+  "search": {
+    "keyword": "Search jobs",
+    "placeholder": "Job title, skill or employer name...",
+    "allCategories": "All categories",
+    "category": "Category",
+    "button": "Search"
+  },
+  "hero": {
+    "badge": "Jobs & freelance platform",
+    "title": "Find the right job, or hand your project to an expert",
+    "subtitle": "Karyab brings employers and freelancers together in one simple place. Browse listings, send proposals and start the conversation.",
+    "browse": "Browse jobs",
+    "register": "Sign up for free",
+    "demoNote": "Demo version: all data is fictional and stored only in your browser."
+  },
+  "intro": {
+    "title": "What is Karyab?",
+    "text": "Karyab is a demo platform for jobs and freelance projects. Employers post projects, freelancers send proposals, and a private chat is created once a proposal is accepted.",
+    "point1Title": "Simple sign-up",
+    "point1Text": "Join in a few steps with a phone number and a demo verification code.",
+    "point2Title": "Complete categories",
+    "point2Text": "30 job categories, from programming to home-based businesses.",
+    "point3Title": "Private chat",
+    "point3Text": "After a proposal is accepted, employer and freelancer coordinate in a separate chat."
+  },
+  "categories": {
+    "title": "Job categories",
+    "subtitle": "Pick a category to see its listings.",
+    "showAll": "Show all categories",
+    "showLess": "Show fewer"
+  },
+  "jobs": {
+    "title": "Latest opportunities",
+    "subtitle": "Use search and filters to find the right listing.",
+    "price": "Budget range",
+    "sort": "Sort by",
+    "results": "{count} jobs found",
+    "empty": "No jobs match these filters.",
+    "emptyHint": "Try a different search term or clear the filters.",
+    "priceOptions": {
+      "all": "Any budget",
+      "under5": "Under 5 million",
+      "from5to15": "5 to 15 million",
+      "from15to30": "15 to 30 million",
+      "over30": "Over 30 million"
+    },
+    "sortOptions": {
+      "newest": "Newest",
+      "priceHigh": "Highest budget",
+      "priceLow": "Lowest budget",
+      "durationShort": "Shortest duration"
+    }
+  },
+  "suggested": {
+    "title": "Suggested projects",
+    "subtitle": "High-budget projects getting attention right now."
+  },
+  "stats": {
+    "title": "Karyab at a glance",
+    "jobs": "Active listings",
+    "categories": "Job categories",
+    "employers": "Employers",
+    "budget": "Million Toman in project budgets"
+  },
+  "how": {
+    "title": "How it works",
+    "subtitle": "Get started in four simple steps.",
+    "step1Title": "Sign up",
+    "step1Text": "Register with your phone number and choose your role.",
+    "step2Title": "Post or find a project",
+    "step2Text": "Employers create projects and freelancers search listings.",
+    "step3Title": "Send a proposal",
+    "step3Text": "Freelancers send their proposed price and timeline.",
+    "step4Title": "Chat and agree",
+    "step4Text": "Once a proposal is accepted, you coordinate in a private chat."
+  },
+  "reviews": {
+    "title": "User reviews",
+    "subtitle": "Experiences of sample users (demo data)",
+    "rating": "Rated {count} out of 5"
+  },
+  "cta": {
+    "title": "Ready to get started?",
+    "text": "Sign up now and create your first project or proposal.",
+    "button": "Join Karyab"
+  },
+  "about": {
+    "title": "About us",
+    "subtitle": "Learn more about Karyab and why it was built.",
+    "introTitle": "What does Karyab do?",
+    "introText": "Karyab is a jobs and freelance platform that connects employers and professionals through a simple flow: post a project, receive proposals, accept and chat.",
+    "demoNote": "This site is a demo portfolio project and all information on it is fictional.",
+    "goalsTitle": "Our goals",
+    "goal1Title": "Easy access",
+    "goal1Text": "Finding listings and posting projects should be simple and fast for everyone.",
+    "goal2Title": "Transparency",
+    "goal2Text": "Budget, duration and terms of every project are clear from the start.",
+    "goal3Title": "Effective communication",
+    "goal3Text": "Employer and freelancer coordinate in a dedicated chat.",
+    "visionTitle": "Our vision",
+    "visionText": "To build a place where every professional can find the right opportunity and every employer can confidently hand their project to the right person.",
+    "benefitsTitle": "Why Karyab",
+    "benefit1Title": "Speed",
+    "benefit1Text": "Post a project or send a proposal in minutes.",
+    "benefit2Title": "Variety",
+    "benefit2Text": "30 job categories with diverse subcategories.",
+    "benefit3Title": "Two separate roles",
+    "benefit3Text": "Dedicated panels for employers and freelancers.",
+    "benefit4Title": "Bilingual",
+    "benefit4Text": "Full support for Persian and English."
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Have a suggestion, complaint or question? Write to us.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "success": "Your message was saved. (Demo version: it is stored only in your browser.)",
+    "fixErrors": "Please fix the errors in the form.",
+    "infoTitle": "A note about this demo",
+    "infoText": "This site has no backend. Messages are stored only in your browser's memory and are not sent to anyone.",
+    "sensitiveWarning": "Please do not enter sensitive information such as passwords, national ID numbers or card numbers."
+  },
+  "jobDetails": {
+    "description": "Description",
+    "summary": "Job summary",
+    "employer": "Employer",
+    "category": "Category",
+    "price": "Budget",
+    "duration": "Duration",
+    "published": "Published",
+    "skills": "Required skills",
+    "terms": "Terms",
+    "apply": "Send proposal",
+    "applySoon": "Sending proposals will be enabled in one of the next steps.",
+    "similar": "Similar projects",
+    "notFound": "Job not found.",
+    "back": "Back to home"
+  },
+  "proposals": {
+    "alreadySent": "Your proposal has been sent",
+    "statusLine": "Status: {status}",
+    "quotaLeft": "{count} proposals remaining",
+    "quotaEnded": "You have used all your proposals. Buy a plan to continue.",
+    "onlyFreelancers": "Only freelancers can send proposals.",
+    "duplicate": "You have already sent a proposal for this project.",
+    "sent": "Your proposal was sent.",
+    "storageError": "Saving failed. Your browser storage may be full.",
+    "status": {
+      "pending": "Pending review",
+      "accepted": "Accepted",
+      "rejected": "Rejected"
+    },
+    "modal": {
+      "title": "Send a proposal for this project",
+      "project": "Project",
+      "quotaInfo": "Your remaining quota: {count} proposals",
+      "price": "Proposed price (Toman)",
+      "duration": "Proposed duration (days)",
+      "message": "Description",
+      "messagePlaceholder": "Explain why you are a good fit for this project and how you will do it.",
+      "safetyNote": "Do not write phone numbers, card numbers or direct contact links in the proposal. Chat happens inside Karyab once the proposal is accepted.",
+      "submit": "Send proposal",
+      "cancel": "Cancel",
+      "fixErrors": "Please fix the errors in the form."
+    },
+    "my": {
+      "nav": "My proposals",
+      "title": "My proposals",
+      "subtitle": "The proposals you have sent to projects.",
+      "activePlan": "Current plan",
+      "quotaTitle": "Proposal quota",
+      "quotaUsage": "{used} of {limit} active proposals",
+      "buyMore": "Buy a plan",
+      "note": "Rejected proposals do not count against your active quota.",
+      "empty": "You haven't sent any proposals yet.",
+      "browse": "Browse jobs",
+      "price": "Proposed price",
+      "duration": "Proposed duration",
+      "sentAt": "Sent on",
+      "deletedJob": "Deleted listing"
+    }
+  },
+  "pricing": {
+    "nav": "Plans",
+    "title": "Subscription plans",
+    "subtitle": "Choose a plan to send more proposals.",
+    "demoNote": "Demo version: no real payment is made and no banking information is collected.",
+    "quotaBanner": "You have used all your proposals. Buy one of the plans to send a new proposal.",
+    "activePlan": "Active plan",
+    "remaining": "Proposals remaining",
+    "remainingValue": "{remaining} of {limit}",
+    "currentPlan": "Current plan",
+    "recommended": "Recommended",
+    "requestsCount": "{count} proposals",
+    "perRequest": "About {price} Toman per proposal",
+    "noExpiry": "No expiry date",
+    "buy": "Buy plan",
+    "loginToBuy": "Log in to buy",
+    "onlyFreelancers": "Only freelancers can buy plans",
+    "free": {
+      "name": "Free",
+      "price": "Free",
+      "feature": "{count} active proposals at a time",
+      "note": "The base plan for every freelancer"
+    }
+  },
+  "payment": {
+    "title": "Demo payment",
+    "subtitle": "This page is for demonstration only.",
+    "warning": "No real payment is made. No card number or banking information is collected or stored.",
+    "summary": "Order summary",
+    "plan": "Plan",
+    "requests": "Number of proposals",
+    "total": "Amount due",
+    "pay": "Demo payment",
+    "processing": "Processing...",
+    "back": "Back to plans",
+    "successTitle": "Demo payment completed",
+    "successText": "The {plan} plan is active and {count} proposals were added to your quota.",
+    "transaction": "Fake transaction number",
+    "newRemaining": "Proposals remaining",
+    "goJobs": "Browse jobs",
+    "goRequests": "My proposals",
+    "fakeNotice": "This transaction is fictional and recorded only in your browser.",
+    "notFound": "The selected plan was not found.",
+    "error": "The plan could not be activated. Your browser storage may be full."
+  },
+  "employer": {
+    "nav": "Employer panel",
+    "title": "Employer panel",
+    "subtitle": "Manage your projects, received proposals and chats.",
+    "newProject": "Post a new project",
+    "tabsLabel": "Employer panel sections",
+    "jobClosed": "This project no longer accepts new proposals.",
+    "tabs": {
+      "projects": "My projects",
+      "active": "Active projects",
+      "received": "Received proposals",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "chats": "Chats"
+    },
+    "projectStatus": {
+      "open": "Accepting proposals",
+      "inProgress": "In progress",
+      "completed": "Completed"
+    },
+    "empty": {
+      "projects": "You haven't posted any projects yet.",
+      "active": "You have no active projects.",
+      "received": "You have no new proposals to review.",
+      "accepted": "You haven't accepted any proposals yet.",
+      "rejected": "You have no rejected proposals.",
+      "chats": "No chats yet. A private chat is created when you accept a proposal."
+    },
+    "project": {
+      "requests": "{pending} pending of {total} proposals",
+      "viewJob": "View listing",
+      "viewRequests": "Review proposals",
+      "complete": "Mark as completed",
+      "published": "Published"
+    },
+    "request": {
+      "project": "Project",
+      "proposedPrice": "Proposed price",
+      "proposedDuration": "Proposed duration",
+      "projectBudget": "Listing budget",
+      "sentAt": "Sent on",
+      "accept": "Accept proposal",
+      "reject": "Reject proposal",
+      "unknownFreelancer": "Deleted freelancer",
+      "unknownProject": "Deleted listing",
+      "chatCreated": "A private chat was created for this proposal.",
+      "jobTakenHint": "This project has been handed to another freelancer."
+    },
+    "confirm": {
+      "acceptTitle": "Accept proposal",
+      "acceptText": "By accepting, the project '{project}' is handed to {name} and a private chat is created. Continue?",
+      "rejectTitle": "Reject proposal",
+      "rejectText": "Reject the proposal from {name} for the project '{project}'?",
+      "completeTitle": "Mark as completed",
+      "completeText": "Mark the project '{project}' as completed?",
+      "yes": "Yes, continue",
+      "no": "Cancel"
+    },
+    "toast": {
+      "accepted": "The proposal was accepted and a chat was created.",
+      "rejected": "The proposal was rejected.",
+      "completed": "The project was marked as completed.",
+      "jobTaken": "This project has already been handed to another freelancer.",
+      "error": "The action could not be completed. Please try again.",
+      "storage": "Saving failed. Your browser storage may be full."
+    },
+    "chats": {
+      "with": "Chat with {name}",
+      "created": "Created on {date}"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address you entered does not exist or has not been built yet.",
+    "back": "Back to home"
+  },
+  "chat": {
+    "nav": "Chats",
+    "title": "Chats",
+    "listTitle": "My chats",
+    "emptyList": "You have no chats yet. A private chat is created once a proposal is accepted.",
+    "selectPrompt": "Choose a chat from the list.",
+    "back": "Back to chats",
+    "openChat": "Open chat",
+    "unknownUser": "Deleted user",
+    "noPreview": "Chat created; send the first message.",
+    "systemPreview": "Agreement update",
+    "noMessages": "No messages yet. Send the first one.",
+    "you": "You",
+    "messageLabel": "Message",
+    "placeholder": "Write your message...",
+    "send": "Send",
+    "storageError": "Saving failed. Your browser storage may be full.",
+    "blockedToast": "The message was not sent; contact or banking information was detected.",
+    "blockedTitle": "This message will not be sent",
+    "blockedText": "Your message contains: {items}. For your safety, sharing this information in chat is not allowed.",
+    "safetyNote": "Phone numbers, card numbers and direct contact links are blocked in chat. Note: this filter is for demonstration only and is not real security.",
+    "flag": {
+      "phone": "a phone number",
+      "card": "a card or IBAN number",
+      "link": "a link or direct contact"
+    },
+    "agreement": {
+      "status": {
+        "none": "No agreement",
+        "proposed": "Awaiting approval",
+        "agreed": "Agreed"
+      },
+      "noneText": "No agreement has been recorded yet.",
+      "byMe": "Your proposal",
+      "byOther": "Proposal from {name}",
+      "agreedText": "The agreement is final.",
+      "propose": "Propose agreement",
+      "proposeNew": "Propose a new amount",
+      "amount": "Agreed amount (Toman)",
+      "submit": "Submit proposal",
+      "cancel": "Cancel",
+      "accept": "Accept agreement",
+      "decline": "Decline proposal",
+      "withdraw": "Withdraw proposal",
+      "viewPrepayment": "View prepayment"
+    },
+    "events": {
+      "proposed": "{name} proposed {amount} Toman.",
+      "accepted": "{name} accepted the agreement; the final amount is {amount} Toman.",
+      "declined": "{name} declined the agreement proposal.",
+      "withdrawn": "{name} withdrew the agreement proposal."
+    },
+    "toast": {
+      "proposed": "The agreement proposal was submitted.",
+      "accepted": "The agreement is final.",
+      "declined": "The proposal was declined.",
+      "withdrawn": "The proposal was withdrawn.",
+      "error": "The action could not be completed. Please try again."
+    },
+    "prepay": {
+      "title": "Demo prepayment",
+      "subtitle": "Summary of the agreement between employer and freelancer",
+      "notAgreed": "No final agreement has been recorded yet. This page becomes active once both sides confirm the amount.",
+      "goChat": "Back to chat",
+      "notFound": "This page was not found or does not belong to you.",
+      "project": "Project",
+      "employer": "Employer",
+      "freelancer": "Freelancer",
+      "agreedAmount": "Agreed amount",
+      "agreementStatus": "Agreement status",
+      "statusAgreed": "Agreed",
+      "agreedAt": "Agreement date",
+      "sample": "Sample prepayment ({percent}% of the agreed amount)",
+      "sampleNote": "This amount is only a sample suggestion and is not binding.",
+      "notice": "Payment is made outside Karyab, directly between the parties. In this demo version Karyab is not a financial intermediary.",
+      "noCard": "No card number or banking information is collected or stored on this site."
+    },
+    "note": "The chat page will be enabled in the next step."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "karyab",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+  "dev": "vite",
+  "generate:otp": "node scripts/generate-otp-codes.mjs",
+  "build": "vite build && node scripts/prepare-dist.mjs",
+  "build:pages": "vite build --base=/karyab/ && node scripts/prepare-dist.mjs",
+  "build:domain": "vite build --base=/ && node scripts/prepare-dist.mjs --cname=karyab.ir",
+  "preview": "vite preview",
+  "lint": "eslint .",
+  "predeploy": "npm run build:pages",
+  "deploy": "gh-pages -d dist",
+  "predeploy:domain": "npm run build:domain",
+  "deploy:domain": "gh-pages -d dist"
+},
+  "dependencies": {
+    "lucide-react": "^1.73.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.5",
+    "recharts": "^3.10.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "eslint": "^10.14.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.7",
+    "gh-pages": "^6.3.0",
+    "globals": "^17.13.0",
+    "vite": "^8.3.6"
+  }
+}

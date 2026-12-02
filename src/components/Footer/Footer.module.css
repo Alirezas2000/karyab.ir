@@ -1,0 +1,17 @@
+.footer {
+  margin-top: var(--space-8);
+  padding-block: var(--space-6);
+  background: var(--color-primary-dark);
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
+
+.demo {
+  color: var(--color-accent-yellow);
+  font-weight: 500;
+}
+
+.rights {
+  margin: 0;
+  font-size: 0.9rem;
+}

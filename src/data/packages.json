@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bronze",
+    "tier": "bronze",
+    "requests": 10,
+    "price": 99000,
+    "name": { "fa": "برنز", "en": "Bronze" }
+  },
+  {
+    "id": "gold",
+    "tier": "gold",
+    "requests": 50,
+    "price": 299000,
+    "name": { "fa": "طلایی", "en": "Gold" }
+  },
+  {
+    "id": "diamond",
+    "tier": "diamond",
+    "requests": 100,
+    "price": 499000,
+    "name": { "fa": "الماس", "en": "Diamond" }
+  }
+]

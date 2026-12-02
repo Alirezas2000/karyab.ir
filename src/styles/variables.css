@@ -1,0 +1,68 @@
+:root {
+  /* Brand palette */
+  --color-primary: #4000a0;
+  --color-primary-light: #8010e0;
+  --color-primary-dark: #200060;
+  --color-accent-red: #f04000;
+  --color-accent-orange: #f08000;
+  --color-accent-yellow: #ffb000;
+  --color-white: #ffffff;
+  --color-bg: #f7f4ff;
+
+  /* Text */
+  --color-text: #1b1233;
+  --color-text-muted: #6b6485;
+  --color-border: #e4dcf5;
+
+  /* Status */
+  --color-success: #1e9e6a;
+  --color-danger: #d63a1a;
+  --color-warning: #f08000;
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #4000a0 0%, #8010e0 100%);
+  --gradient-accent: linear-gradient(135deg, #f04000 0%, #f08000 55%, #ffb000 100%);
+  --gradient-soft: linear-gradient(180deg, #ffffff 0%, #f7f4ff 100%);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(64, 0, 160, 0.06);
+  --shadow-md: 0 8px 24px rgba(64, 0, 160, 0.1);
+  --shadow-lg: 0 16px 48px rgba(32, 0, 96, 0.16);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 72px;
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 72px;
+
+  /* Motion */
+  --transition-fast: 0.15s ease;
+  --transition: 0.25s ease;
+
+  /* Fonts (overridden per language) */
+  --font-fa: "Vazirmatn", "Tahoma", sans-serif;
+  --font-en: "Inter", "Segoe UI", Arial, sans-serif;
+  --font-main: var(--font-fa);
+}
+
+html[lang="en"] {
+  --font-main: var(--font-en);
+}
+
+html[lang="fa"] {
+  --font-main: var(--font-fa);
+}
